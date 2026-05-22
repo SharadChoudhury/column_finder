@@ -1,0 +1,3190 @@
+{
+  "version": 2,
+  "enriched_at": "2026-05-22T20:15:51.452560+00:00",
+  "provider": "openai",
+  "model": "gpt-4o-mini",
+  "hf_local": false,
+  "synonyms_file": "synonyms.json",
+  "column_count": 102,
+  "records": [
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_k",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "expanded_name": "Account Key",
+      "business_meaning": "A unique identifier for each bank account in the system. This key is used to reference accounts in various operations and transactions.",
+      "synonyms": [
+        "account key",
+        "account identifier",
+        "unique account ID"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "account key",
+        "unique identifier for accounts"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: acc_k\nExpanded Name: Account Key\nBusiness Meaning: A unique identifier for each bank account in the system. This key is used to reference accounts in various operations and transactions.\nSynonyms: account key account identifier unique account ID\nSearch Phrases: account key unique identifier for accounts\nSemantic Tags: account\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 1 2 3 4 5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.0,
+      "sample_values": [
+        "ACC2001",
+        "ACC2002",
+        "ACC2003",
+        "ACC2004",
+        "ACC2005"
+      ],
+      "expanded_name": "Account ID",
+      "business_meaning": "A unique alphanumeric identifier assigned to each bank account. It is used for tracking and managing account-related activities.",
+      "synonyms": [
+        "account number",
+        "account identification"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "account ID",
+        "bank account number"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: acc_id\nExpanded Name: Account ID\nBusiness Meaning: A unique alphanumeric identifier assigned to each bank account. It is used for tracking and managing account-related activities.\nSynonyms: account number account identification\nSearch Phrases: account ID bank account number\nSemantic Tags: account\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: ACC2001 ACC2002 ACC2003 ACC2004 ACC2005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "cst_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 8.0,
+      "sample_values": [
+        "CUST1001",
+        "CUST1002",
+        "CUST1003",
+        "CUST1004",
+        "CUST1005"
+      ],
+      "expanded_name": "Customer ID",
+      "business_meaning": "A unique identifier for each customer associated with the bank. This ID links customers to their respective accounts.",
+      "synonyms": [
+        "customer number",
+        "customer identification"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "customer ID",
+        "unique customer identifier"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_id\nExpanded Name: Customer ID\nBusiness Meaning: A unique identifier for each customer associated with the bank. This ID links customers to their respective accounts.\nSynonyms: customer number customer identification\nSearch Phrases: customer ID unique customer identifier\nSemantic Tags: customer\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: CUST1001 CUST1002 CUST1003 CUST1004 CUST1005\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "prd_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "SAV",
+        "CHK",
+        "HML"
+      ],
+      "expanded_name": "Product Code",
+      "business_meaning": "A code representing the type of banking product associated with the account, such as savings, checking, or home loan.",
+      "synonyms": [
+        "product type",
+        "account product code"
+      ],
+      "semantic_tags": [
+        "product"
+      ],
+      "search_phrases": [
+        "product code",
+        "type of banking product"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: prd_cd\nExpanded Name: Product Code\nBusiness Meaning: A code representing the type of banking product associated with the account, such as savings, checking, or home loan.\nSynonyms: product type account product code\nSearch Phrases: product code type of banking product\nSemantic Tags: product\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: SAV CHK HML\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_st_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "ACT",
+        "DOR",
+        "CLS"
+      ],
+      "expanded_name": "Account Status Code",
+      "business_meaning": "A code indicating the current status of the account, such as active, dormant, or closed. This helps in managing account lifecycle.",
+      "synonyms": [
+        "account status",
+        "status code"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "account status code",
+        "current account status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: acc_st_cd\nExpanded Name: Account Status Code\nBusiness Meaning: A code indicating the current status of the account, such as active, dormant, or closed. This helps in managing account lifecycle.\nSynonyms: account status status code\nSearch Phrases: account status code current account status\nSemantic Tags: account\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: ACT DOR CLS\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_opn_dt",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2018-05-10",
+        "2019-06-15",
+        "2015-09-30",
+        "2021-03-15",
+        "2016-07-20"
+      ],
+      "expanded_name": "Account Opening Date",
+      "business_meaning": "The date when the bank account was opened. This information is crucial for understanding account tenure and eligibility for certain products.",
+      "synonyms": [
+        "opening date",
+        "date account opened"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "account opening date",
+        "date when account was opened"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: acc_opn_dt\nExpanded Name: Account Opening Date\nBusiness Meaning: The date when the bank account was opened. This information is crucial for understanding account tenure and eligibility for certain products.\nSynonyms: opening date date account opened\nSearch Phrases: account opening date date when account was opened\nSemantic Tags: account\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 2018-05-10 2019-06-15 2015-09-30 2021-03-15 2016-07-20\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_cls_dt",
+      "data_type": "object",
+      "distinct_count": 1,
+      "null_count": 9,
+      "null_pct": 90.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2023-09-01"
+      ],
+      "expanded_name": "Account Closing Date",
+      "business_meaning": "The date when the bank account was closed. This is important for tracking account history and compliance.",
+      "synonyms": [
+        "closing date",
+        "date account closed"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "account closing date",
+        "date when account was closed"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: acc_cls_dt\nExpanded Name: Account Closing Date\nBusiness Meaning: The date when the bank account was closed. This is important for tracking account history and compliance.\nSynonyms: closing date date account closed\nSearch Phrases: account closing date date when account was closed\nSemantic Tags: account\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 2023-09-01\nDistinct Count: 1\nNull Percent: 90.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "od_lmt_amt",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "10000",
+        "5000",
+        "100000",
+        "15000",
+        "25000"
+      ],
+      "expanded_name": "Overdraft Limit Amount",
+      "business_meaning": "The maximum amount that can be overdrawn from the account. This limit is crucial for managing customer credit risk.",
+      "synonyms": [
+        "overdraft limit",
+        "maximum overdraft amount"
+      ],
+      "semantic_tags": [
+        "limit"
+      ],
+      "search_phrases": [
+        "overdraft limit amount",
+        "maximum overdraft allowed"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: od_lmt_amt\nExpanded Name: Overdraft Limit Amount\nBusiness Meaning: The maximum amount that can be overdrawn from the account. This limit is crucial for managing customer credit risk.\nSynonyms: overdraft limit maximum overdraft amount\nSearch Phrases: overdraft limit amount maximum overdraft allowed\nSemantic Tags: limit\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 10000 5000 100000 15000 25000\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "int_rt_pct",
+      "data_type": "float64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "3.5",
+        "1.5",
+        "7.2",
+        "2.5",
+        "1.2"
+      ],
+      "expanded_name": "Interest Rate Percentage",
+      "business_meaning": "The percentage rate at which interest is earned on the account balance. This is vital for calculating interest accruals.",
+      "synonyms": [
+        "interest rate",
+        "rate of interest"
+      ],
+      "semantic_tags": [
+        "interest"
+      ],
+      "search_phrases": [
+        "interest rate percentage",
+        "rate at which interest is earned"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: int_rt_pct\nExpanded Name: Interest Rate Percentage\nBusiness Meaning: The percentage rate at which interest is earned on the account balance. This is vital for calculating interest accruals.\nSynonyms: interest rate rate of interest\nSearch Phrases: interest rate percentage rate at which interest is earned\nSemantic Tags: interest\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 3.5 1.5 7.2 2.5 1.2\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "bal_amt",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "25000",
+        "80000",
+        "4500000",
+        "1200",
+        "90000"
+      ],
+      "expanded_name": "Balance Amount",
+      "business_meaning": "The current balance in the bank account. This figure is essential for customers to manage their finances effectively.",
+      "synonyms": [
+        "account balance",
+        "current balance"
+      ],
+      "semantic_tags": [
+        "balance"
+      ],
+      "search_phrases": [
+        "balance amount",
+        "current account balance"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: bal_amt\nExpanded Name: Balance Amount\nBusiness Meaning: The current balance in the bank account. This figure is essential for customers to manage their finances effectively.\nSynonyms: account balance current balance\nSearch Phrases: balance amount current account balance\nSemantic Tags: balance\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 25000 80000 4500000 1200 90000\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "curr_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "INR",
+        "AUD",
+        "USD"
+      ],
+      "expanded_name": "Currency Code",
+      "business_meaning": "The code representing the currency in which the account is held, such as INR for Indian Rupee or USD for US Dollar.",
+      "synonyms": [
+        "currency type",
+        "currency identifier"
+      ],
+      "semantic_tags": [
+        "currency"
+      ],
+      "search_phrases": [
+        "currency code",
+        "type of currency used"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: curr_cd\nExpanded Name: Currency Code\nBusiness Meaning: The code representing the currency in which the account is held, such as INR for Indian Rupee or USD for US Dollar.\nSynonyms: currency type currency identifier\nSearch Phrases: currency code type of currency used\nSemantic Tags: currency\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: INR AUD USD\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "brnch_cd",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 5.0,
+      "sample_values": [
+        "BR101",
+        "BR102",
+        "BR103",
+        "BR104",
+        "BR105"
+      ],
+      "expanded_name": "Branch Code",
+      "business_meaning": "A code identifying the specific branch of the bank where the account is maintained. This helps in branch-level operations and reporting.",
+      "synonyms": [
+        "branch identifier",
+        "bank branch code"
+      ],
+      "semantic_tags": [
+        "branch"
+      ],
+      "search_phrases": [
+        "branch code",
+        "identifier for bank branch"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: brnch_cd\nExpanded Name: Branch Code\nBusiness Meaning: A code identifying the specific branch of the bank where the account is maintained. This helps in branch-level operations and reporting.\nSynonyms: branch identifier bank branch code\nSearch Phrases: branch code identifier for bank branch\nSemantic Tags: branch\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: BR101 BR102 BR103 BR104 BR105\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_typ_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "IND",
+        "JNT"
+      ],
+      "expanded_name": "Account Type Code",
+      "business_meaning": "A code that indicates the type of account, such as individual or joint. This is important for understanding account ownership.",
+      "synonyms": [
+        "account type",
+        "type of account"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "account type code",
+        "type of account ownership"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: acc_typ_cd\nExpanded Name: Account Type Code\nBusiness Meaning: A code that indicates the type of account, such as individual or joint. This is important for understanding account ownership.\nSynonyms: account type type of account\nSearch Phrases: account type code type of account ownership\nSemantic Tags: account\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: IND JNT\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "fee_plan_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "FP1",
+        "FP2"
+      ],
+      "expanded_name": "Fee Plan Code",
+      "business_meaning": "A code representing the fee structure associated with the account. This is important for understanding account costs.",
+      "synonyms": [
+        "fee structure",
+        "fee plan"
+      ],
+      "semantic_tags": [
+        "fee"
+      ],
+      "search_phrases": [
+        "fee plan code",
+        "account fee structure"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: fee_plan_cd\nExpanded Name: Fee Plan Code\nBusiness Meaning: A code representing the fee structure associated with the account. This is important for understanding account costs.\nSynonyms: fee structure fee plan\nSearch Phrases: fee plan code account fee structure\nSemantic Tags: fee\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: FP1 FP2\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "stmt_freq_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "M",
+        "Q"
+      ],
+      "expanded_name": "Statement Frequency Code",
+      "business_meaning": "A code indicating how often account statements are generated, such as monthly or quarterly. This helps in customer communication.",
+      "synonyms": [
+        "statement frequency",
+        "frequency of statements"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "statement frequency code",
+        "how often account statements are issued"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: stmt_freq_cd\nExpanded Name: Statement Frequency Code\nBusiness Meaning: A code indicating how often account statements are generated, such as monthly or quarterly. This helps in customer communication.\nSynonyms: statement frequency frequency of statements\nSearch Phrases: statement frequency code how often account statements are issued\nSemantic Tags: account\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: M Q\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "tax_pkg_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "Tax Package Indicator",
+      "business_meaning": "An indicator showing whether the account is part of a specific tax package. This is relevant for tax reporting and compliance.",
+      "synonyms": [
+        "tax package",
+        "tax plan indicator"
+      ],
+      "semantic_tags": [
+        "tax"
+      ],
+      "search_phrases": [
+        "tax package indicator",
+        "is account part of tax package"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: tax_pkg_ind\nExpanded Name: Tax Package Indicator\nBusiness Meaning: An indicator showing whether the account is part of a specific tax package. This is relevant for tax reporting and compliance.\nSynonyms: tax package tax plan indicator\nSearch Phrases: tax package indicator is account part of tax package\nSemantic Tags: tax\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CBS",
+        "LMS"
+      ],
+      "expanded_name": "Source System Code",
+      "business_meaning": "A code indicating the system from which the account data was sourced. This is important for data integrity and tracking.",
+      "synonyms": [
+        "source system",
+        "data source code"
+      ],
+      "semantic_tags": [
+        "system"
+      ],
+      "search_phrases": [
+        "source system code",
+        "origin of account data"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: Source System Code\nBusiness Meaning: A code indicating the system from which the account data was sourced. This is important for data integrity and tracking.\nSynonyms: source system data source code\nSearch Phrases: source system code origin of account data\nSemantic Tags: system\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: CBS LMS\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "rec_eff_ts",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2024-01-01",
+        "2023-01-01",
+        "2022-01-01"
+      ],
+      "expanded_name": "Record Effective Timestamp",
+      "business_meaning": "A timestamp indicating when the record became effective. This is crucial for tracking changes over time.",
+      "synonyms": [
+        "effective date",
+        "record timestamp"
+      ],
+      "semantic_tags": [
+        "record"
+      ],
+      "search_phrases": [
+        "record effective timestamp",
+        "when record became effective"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rec_eff_ts\nExpanded Name: Record Effective Timestamp\nBusiness Meaning: A timestamp indicating when the record became effective. This is crucial for tracking changes over time.\nSynonyms: effective date record timestamp\nSearch Phrases: record effective timestamp when record became effective\nSemantic Tags: record\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 2024-01-01 2023-01-01 2022-01-01\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "rec_exp_ts",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "9999-12-31",
+        "2023-09-01"
+      ],
+      "expanded_name": "Record Expiry Timestamp",
+      "business_meaning": "A timestamp indicating when the record is set to expire. This is important for data lifecycle management.",
+      "synonyms": [
+        "expiry date",
+        "record expiration"
+      ],
+      "semantic_tags": [
+        "record"
+      ],
+      "search_phrases": [
+        "record expiry timestamp",
+        "when record will expire"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rec_exp_ts\nExpanded Name: Record Expiry Timestamp\nBusiness Meaning: A timestamp indicating when the record is set to expire. This is important for data lifecycle management.\nSynonyms: expiry date record expiration\nSearch Phrases: record expiry timestamp when record will expire\nSemantic Tags: record\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 9999-12-31 2023-09-01\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "curr_rec_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "Current Record Indicator",
+      "business_meaning": "An indicator showing whether the record is the current version. This is essential for maintaining accurate and up-to-date records.",
+      "synonyms": [
+        "current record",
+        "active record indicator"
+      ],
+      "semantic_tags": [
+        "record"
+      ],
+      "search_phrases": [
+        "current record indicator",
+        "is this the active record"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: curr_rec_ind\nExpanded Name: Current Record Indicator\nBusiness Meaning: An indicator showing whether the record is the current version. This is essential for maintaining accurate and up-to-date records.\nSynonyms: current record active record indicator\nSearch Phrases: current record indicator is this the active record\nSemantic Tags: record\nTable: accounts\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_k",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "expanded_name": "Customer Key",
+      "business_meaning": "A unique identifier for each customer in the database, used for referencing customer records.",
+      "synonyms": [
+        "customer key",
+        "customer identifier",
+        "customer ID"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "unique customer key",
+        "customer reference number"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_k\nExpanded Name: Customer Key\nBusiness Meaning: A unique identifier for each customer in the database, used for referencing customer records.\nSynonyms: customer key customer identifier customer ID\nSearch Phrases: unique customer key customer reference number\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 1 2 3 4 5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 8.0,
+      "sample_values": [
+        "CUST1001",
+        "CUST1002",
+        "CUST1003",
+        "CUST1004",
+        "CUST1005"
+      ],
+      "expanded_name": "Customer ID",
+      "business_meaning": "A unique code assigned to each customer for identification purposes, often used in transactions and account management.",
+      "synonyms": [
+        "customer identification number",
+        "customer account ID"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "customer ID",
+        "CUST identifier"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_id\nExpanded Name: Customer ID\nBusiness Meaning: A unique code assigned to each customer for identification purposes, often used in transactions and account management.\nSynonyms: customer identification number customer account ID\nSearch Phrases: customer ID CUST identifier\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: CUST1001 CUST1002 CUST1003 CUST1004 CUST1005\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_typ_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "RET",
+        "PRM",
+        "BUS"
+      ],
+      "expanded_name": "Customer Type Code",
+      "business_meaning": "A code that categorizes customers based on their relationship with the bank, such as retail, premium, or business.",
+      "synonyms": [
+        "customer category",
+        "customer classification"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "type of customer",
+        "customer classification code"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_typ_cd\nExpanded Name: Customer Type Code\nBusiness Meaning: A code that categorizes customers based on their relationship with the bank, such as retail, premium, or business.\nSynonyms: customer category customer classification\nSearch Phrases: type of customer customer classification code\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: RET PRM BUS\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_nm_ln1",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.3,
+      "sample_values": [
+        "Rahul Sharma",
+        "Priya Iyer",
+        "Amit Verma",
+        "Neha Kapoor",
+        "Arjun Nair"
+      ],
+      "expanded_name": "Customer Name Line 1",
+      "business_meaning": "The primary name of the customer, typically the first and last name, used for identification and communication.",
+      "synonyms": [
+        "customer full name",
+        "customer name"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "customer name",
+        "full name of customer"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_nm_ln1\nExpanded Name: Customer Name Line 1\nBusiness Meaning: The primary name of the customer, typically the first and last name, used for identification and communication.\nSynonyms: customer full name customer name\nSearch Phrases: customer name full name of customer\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: Rahul Sharma Priya Iyer Amit Verma Neha Kapoor Arjun Nair\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_dob_dt",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "1988-04-12",
+        "1990-11-20",
+        "1975-02-14",
+        "1995-08-30",
+        "1982-01-19"
+      ],
+      "expanded_name": "Customer Date of Birth",
+      "business_meaning": "The date when the customer was born, used for age verification and KYC (Know Your Customer) compliance.",
+      "synonyms": [
+        "customer birth date",
+        "DOB"
+      ],
+      "semantic_tags": [
+        "customer",
+        "kyc"
+      ],
+      "search_phrases": [
+        "date of birth",
+        "customer's birth date"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_dob_dt\nExpanded Name: Customer Date of Birth\nBusiness Meaning: The date when the customer was born, used for age verification and KYC (Know Your Customer) compliance.\nSynonyms: customer birth date DOB\nSearch Phrases: date of birth customer's birth date\nSemantic Tags: customer kyc\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 1988-04-12 1990-11-20 1975-02-14 1995-08-30 1982-01-19\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_gndr_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "M",
+        "F"
+      ],
+      "expanded_name": "Customer Gender Code",
+      "business_meaning": "A code representing the gender of the customer, used for demographic analysis and marketing purposes.",
+      "synonyms": [
+        "gender",
+        "customer gender"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "gender of customer",
+        "customer gender code"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_gndr_cd\nExpanded Name: Customer Gender Code\nBusiness Meaning: A code representing the gender of the customer, used for demographic analysis and marketing purposes.\nSynonyms: gender customer gender\nSearch Phrases: gender of customer customer gender code\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: M F\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_seg_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "STD",
+        "GLD",
+        "PLT"
+      ],
+      "expanded_name": "Customer Segment Code",
+      "business_meaning": "A code that indicates the market segment to which the customer belongs, aiding in targeted marketing and service offerings.",
+      "synonyms": [
+        "customer segment",
+        "market segment code"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "customer segment code",
+        "segment classification"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_seg_cd\nExpanded Name: Customer Segment Code\nBusiness Meaning: A code that indicates the market segment to which the customer belongs, aiding in targeted marketing and service offerings.\nSynonyms: customer segment market segment code\nSearch Phrases: customer segment code segment classification\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: STD GLD PLT\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_res_cntry",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "IN",
+        "AU",
+        "US"
+      ],
+      "expanded_name": "Customer Residence Country",
+      "business_meaning": "The country where the customer resides, important for regulatory compliance and service localization.",
+      "synonyms": [
+        "country of residence",
+        "customer country"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "residence country",
+        "customer's country"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_res_cntry\nExpanded Name: Customer Residence Country\nBusiness Meaning: The country where the customer resides, important for regulatory compliance and service localization.\nSynonyms: country of residence customer country\nSearch Phrases: residence country customer's country\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: IN AU US\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_tax_rsk_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "Customer Tax Risk Indicator",
+      "business_meaning": "An indicator that signifies the tax risk level associated with the customer, used for compliance and risk management.",
+      "synonyms": [
+        "tax risk flag",
+        "tax risk status"
+      ],
+      "semantic_tags": [
+        "customer",
+        "risk"
+      ],
+      "search_phrases": [
+        "tax risk indicator",
+        "customer tax risk"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_tax_rsk_ind\nExpanded Name: Customer Tax Risk Indicator\nBusiness Meaning: An indicator that signifies the tax risk level associated with the customer, used for compliance and risk management.\nSynonyms: tax risk flag tax risk status\nSearch Phrases: tax risk indicator customer tax risk\nSemantic Tags: customer risk\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_kyc_st_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CMP",
+        "PND"
+      ],
+      "expanded_name": "Customer KYC Status Code",
+      "business_meaning": "A code indicating the status of the customer's KYC process, essential for compliance with regulatory requirements.",
+      "synonyms": [
+        "KYC status",
+        "customer KYC"
+      ],
+      "semantic_tags": [
+        "customer",
+        "kyc"
+      ],
+      "search_phrases": [
+        "KYC status code",
+        "customer KYC status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_kyc_st_cd\nExpanded Name: Customer KYC Status Code\nBusiness Meaning: A code indicating the status of the customer's KYC process, essential for compliance with regulatory requirements.\nSynonyms: KYC status customer KYC\nSearch Phrases: KYC status code customer KYC status\nSemantic Tags: customer kyc\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: CMP PND\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_vip_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "Customer VIP Indicator",
+      "business_meaning": "An indicator that shows whether the customer is classified as a VIP, which may affect service levels and benefits.",
+      "synonyms": [
+        "VIP status",
+        "customer VIP flag"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "VIP customer indicator",
+        "customer VIP status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_vip_ind\nExpanded Name: Customer VIP Indicator\nBusiness Meaning: An indicator that shows whether the customer is classified as a VIP, which may affect service levels and benefits.\nSynonyms: VIP status customer VIP flag\nSearch Phrases: VIP customer indicator customer VIP status\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_brnch_cd",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 5.0,
+      "sample_values": [
+        "BR101",
+        "BR102",
+        "BR103",
+        "BR104",
+        "BR105"
+      ],
+      "expanded_name": "Customer Branch Code",
+      "business_meaning": "A code representing the branch of the bank where the customer holds their accounts, important for branch-specific services.",
+      "synonyms": [
+        "branch identifier",
+        "bank branch code"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "branch code",
+        "customer's branch"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_brnch_cd\nExpanded Name: Customer Branch Code\nBusiness Meaning: A code representing the branch of the bank where the customer holds their accounts, important for branch-specific services.\nSynonyms: branch identifier bank branch code\nSearch Phrases: branch code customer's branch\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: BR101 BR102 BR103 BR104 BR105\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_mbl_ph",
+      "data_type": "int64",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "9876543210",
+        "9876543211",
+        "9876543212",
+        "9876543213",
+        "9876543214"
+      ],
+      "expanded_name": "Customer Mobile Phone",
+      "business_meaning": "The mobile phone number of the customer, used for communication and verification purposes.",
+      "synonyms": [
+        "mobile number",
+        "customer phone number"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "customer mobile phone",
+        "mobile contact number"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_mbl_ph\nExpanded Name: Customer Mobile Phone\nBusiness Meaning: The mobile phone number of the customer, used for communication and verification purposes.\nSynonyms: mobile number customer phone number\nSearch Phrases: customer mobile phone mobile contact number\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 9876543210 9876543211 9876543212 9876543213 9876543214\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_eml_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 14.8,
+      "sample_values": [
+        "rahul@gmail.com",
+        "priya@gmail.com",
+        "amit@gmail.com",
+        "neha@gmail.com",
+        "arjun@gmail.com"
+      ],
+      "expanded_name": "Customer Email ID",
+      "business_meaning": "The email address of the customer, used for communication, notifications, and account management.",
+      "synonyms": [
+        "email address",
+        "customer email"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "customer email ID",
+        "email of customer"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_eml_id\nExpanded Name: Customer Email ID\nBusiness Meaning: The email address of the customer, used for communication, notifications, and account management.\nSynonyms: email address customer email\nSearch Phrases: customer email ID email of customer\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: rahul@gmail.com priya@gmail.com amit@gmail.com neha@gmail.com arjun@gmail.com\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_onb_dt",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2018-05-01",
+        "2019-06-10",
+        "2015-09-22",
+        "2021-03-11",
+        "2016-07-19"
+      ],
+      "expanded_name": "Customer Onboarding Date",
+      "business_meaning": "The date when the customer was onboarded, important for tracking customer tenure and service eligibility.",
+      "synonyms": [
+        "onboarding date",
+        "customer start date"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "onboarding date",
+        "customer onboarding date"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_onb_dt\nExpanded Name: Customer Onboarding Date\nBusiness Meaning: The date when the customer was onboarded, important for tracking customer tenure and service eligibility.\nSynonyms: onboarding date customer start date\nSearch Phrases: onboarding date customer onboarding date\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 2018-05-01 2019-06-10 2015-09-22 2021-03-11 2016-07-19\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CRM",
+        "CBS"
+      ],
+      "expanded_name": "Source System Code",
+      "business_meaning": "A code representing the system from which the customer data was sourced, important for data lineage and integration.",
+      "synonyms": [
+        "system source code",
+        "data source"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "source system",
+        "data source code"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: Source System Code\nBusiness Meaning: A code representing the system from which the customer data was sourced, important for data lineage and integration.\nSynonyms: system source code data source\nSearch Phrases: source system data source code\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: CRM CBS\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "rec_eff_ts",
+      "data_type": "object",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2024-01-01",
+        "2023-07-01",
+        "2022-01-01",
+        "2024-01-02",
+        "2023-02-01"
+      ],
+      "expanded_name": "Record Effective Timestamp",
+      "business_meaning": "The timestamp indicating when the customer record became effective, used for tracking changes over time.",
+      "synonyms": [
+        "effective date",
+        "record activation time"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "effective timestamp",
+        "record effective date"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rec_eff_ts\nExpanded Name: Record Effective Timestamp\nBusiness Meaning: The timestamp indicating when the customer record became effective, used for tracking changes over time.\nSynonyms: effective date record activation time\nSearch Phrases: effective timestamp record effective date\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 2024-01-01 2023-07-01 2022-01-01 2024-01-02 2023-02-01\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "rec_exp_ts",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "9999-12-31",
+        "2024-01-01"
+      ],
+      "expanded_name": "Record Expiry Timestamp",
+      "business_meaning": "The timestamp indicating when the customer record will expire, important for data management and compliance.",
+      "synonyms": [
+        "expiry date",
+        "record expiration time"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "expiry timestamp",
+        "record expiration date"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rec_exp_ts\nExpanded Name: Record Expiry Timestamp\nBusiness Meaning: The timestamp indicating when the customer record will expire, important for data management and compliance.\nSynonyms: expiry date record expiration time\nSearch Phrases: expiry timestamp record expiration date\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 9999-12-31 2024-01-01\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "curr_rec_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "Current Record Indicator",
+      "business_meaning": "An indicator that shows whether the record is the current version, used for maintaining data integrity.",
+      "synonyms": [
+        "current record flag",
+        "active record indicator"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "current record indicator",
+        "active record status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: curr_rec_ind\nExpanded Name: Current Record Indicator\nBusiness Meaning: An indicator that shows whether the record is the current version, used for maintaining data integrity.\nSynonyms: current record flag active record indicator\nSearch Phrases: current record indicator active record status\nSemantic Tags: customer\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "hash_val",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 5.0,
+      "sample_values": [
+        "h1x9a",
+        "h2x9b",
+        "h3x9c",
+        "h3x9d",
+        "h4x9e"
+      ],
+      "expanded_name": "Hash Value",
+      "business_meaning": "A hashed value used for data integrity and security purposes, ensuring that customer data has not been altered.",
+      "synonyms": [
+        "hash code",
+        "data hash"
+      ],
+      "semantic_tags": [
+        "customer",
+        "security"
+      ],
+      "search_phrases": [
+        "hash value",
+        "data integrity hash"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: hash_val\nExpanded Name: Hash Value\nBusiness Meaning: A hashed value used for data integrity and security purposes, ensuring that customer data has not been altered.\nSynonyms: hash code data hash\nSearch Phrases: hash value data integrity hash\nSemantic Tags: customer security\nTable: customers\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: h1x9a h2x9b h3x9c h3x9d h4x9e\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_k",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "expanded_name": "Relationship Key",
+      "business_meaning": "This column serves as a unique identifier for the customer-to-account relationship. It links customers to their respective accounts based on ownership or authorization.",
+      "synonyms": [
+        "relationship identifier",
+        "relationship key"
+      ],
+      "semantic_tags": [
+        "customer",
+        "relationship"
+      ],
+      "search_phrases": [
+        "relationship key",
+        "customer account relationship"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rel_k\nExpanded Name: Relationship Key\nBusiness Meaning: This column serves as a unique identifier for the customer-to-account relationship. It links customers to their respective accounts based on ownership or authorization.\nSynonyms: relationship identifier relationship key\nSearch Phrases: relationship key customer account relationship\nSemantic Tags: customer relationship\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 1 2 3 4 5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "cst_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 8.0,
+      "sample_values": [
+        "CUST1001",
+        "CUST1002",
+        "CUST1003",
+        "CUST1004",
+        "CUST1005"
+      ],
+      "expanded_name": "Customer ID",
+      "business_meaning": "This column contains unique identifiers for customers, allowing the system to link customer information to their accounts and relationships.",
+      "synonyms": [
+        "customer identifier",
+        "customer number"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "customer ID",
+        "customer identification"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_id\nExpanded Name: Customer ID\nBusiness Meaning: This column contains unique identifiers for customers, allowing the system to link customer information to their accounts and relationships.\nSynonyms: customer identifier customer number\nSearch Phrases: customer ID customer identification\nSemantic Tags: customer\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: CUST1001 CUST1002 CUST1003 CUST1004 CUST1005\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "acc_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.0,
+      "sample_values": [
+        "ACC2001",
+        "ACC2002",
+        "ACC2003",
+        "ACC2004",
+        "ACC2005"
+      ],
+      "expanded_name": "Account ID",
+      "business_meaning": "This column holds unique identifiers for accounts, enabling the association of specific accounts with customers and their relationships.",
+      "synonyms": [
+        "account identifier",
+        "account number"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "account ID",
+        "account identification"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: acc_id\nExpanded Name: Account ID\nBusiness Meaning: This column holds unique identifiers for accounts, enabling the association of specific accounts with customers and their relationships.\nSynonyms: account identifier account number\nSearch Phrases: account ID account identification\nSemantic Tags: account\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: ACC2001 ACC2002 ACC2003 ACC2004 ACC2005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_typ_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.7,
+      "sample_values": [
+        "OWN",
+        "AUTH",
+        "JOINT"
+      ],
+      "expanded_name": "Relationship Type Code",
+      "business_meaning": "This column categorizes the type of relationship between the customer and the account, such as ownership or authorization.",
+      "synonyms": [
+        "relationship type",
+        "relationship category"
+      ],
+      "semantic_tags": [
+        "customer",
+        "relationship"
+      ],
+      "search_phrases": [
+        "relationship type code",
+        "type of relationship"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rel_typ_cd\nExpanded Name: Relationship Type Code\nBusiness Meaning: This column categorizes the type of relationship between the customer and the account, such as ownership or authorization.\nSynonyms: relationship type relationship category\nSearch Phrases: relationship type code type of relationship\nSemantic Tags: customer relationship\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: OWN AUTH JOINT\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "own_pct",
+      "data_type": "int64",
+      "distinct_count": 4,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "100",
+        "75",
+        "0",
+        "50"
+      ],
+      "expanded_name": "Ownership Percentage",
+      "business_meaning": "This column indicates the percentage of ownership a customer has in a joint account, which is crucial for determining rights and responsibilities.",
+      "synonyms": [
+        "ownership share",
+        "percentage of ownership"
+      ],
+      "semantic_tags": [
+        "customer",
+        "relationship"
+      ],
+      "search_phrases": [
+        "ownership percentage",
+        "percentage of ownership in account"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: own_pct\nExpanded Name: Ownership Percentage\nBusiness Meaning: This column indicates the percentage of ownership a customer has in a joint account, which is crucial for determining rights and responsibilities.\nSynonyms: ownership share percentage of ownership\nSearch Phrases: ownership percentage percentage of ownership in account\nSemantic Tags: customer relationship\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 100 75 0 50\nDistinct Count: 4\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "auth_lvl_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "expanded_name": "Authorization Level Code",
+      "business_meaning": "This column defines the level of authorization granted to a customer for account access, which can vary based on the customer's relationship type.",
+      "synonyms": [
+        "authorization level",
+        "access level"
+      ],
+      "semantic_tags": [
+        "customer",
+        "authorization"
+      ],
+      "search_phrases": [
+        "authorization level code",
+        "customer access level"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: auth_lvl_cd\nExpanded Name: Authorization Level Code\nBusiness Meaning: This column defines the level of authorization granted to a customer for account access, which can vary based on the customer's relationship type.\nSynonyms: authorization level access level\nSearch Phrases: authorization level code customer access level\nSemantic Tags: customer authorization\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: L1 L2 L3\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "pwr_attny_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "Power of Attorney Indicator",
+      "business_meaning": "This column indicates whether a customer has granted power of attorney to another individual for account management.",
+      "synonyms": [
+        "power of attorney flag",
+        "POA indicator"
+      ],
+      "semantic_tags": [
+        "customer",
+        "authorization"
+      ],
+      "search_phrases": [
+        "power of attorney indicator",
+        "POA status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: pwr_attny_ind\nExpanded Name: Power of Attorney Indicator\nBusiness Meaning: This column indicates whether a customer has granted power of attorney to another individual for account management.\nSynonyms: power of attorney flag POA indicator\nSearch Phrases: power of attorney indicator POA status\nSemantic Tags: customer authorization\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_st_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "ACT",
+        "INA"
+      ],
+      "expanded_name": "Relationship Status Code",
+      "business_meaning": "This column reflects the current status of the customer-to-account relationship, indicating whether it is active or inactive.",
+      "synonyms": [
+        "relationship status",
+        "status code"
+      ],
+      "semantic_tags": [
+        "customer",
+        "relationship"
+      ],
+      "search_phrases": [
+        "relationship status code",
+        "current relationship status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rel_st_cd\nExpanded Name: Relationship Status Code\nBusiness Meaning: This column reflects the current status of the customer-to-account relationship, indicating whether it is active or inactive.\nSynonyms: relationship status status code\nSearch Phrases: relationship status code current relationship status\nSemantic Tags: customer relationship\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: ACT INA\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_strt_dt",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2018-05-10",
+        "2019-06-15",
+        "2015-09-30",
+        "2021-03-15",
+        "2016-07-20"
+      ],
+      "expanded_name": "Relationship Start Date",
+      "business_meaning": "This column records the date when the customer-to-account relationship was established, which is important for tracking account history.",
+      "synonyms": [
+        "relationship start date",
+        "start date of relationship"
+      ],
+      "semantic_tags": [
+        "customer",
+        "relationship"
+      ],
+      "search_phrases": [
+        "relationship start date",
+        "date relationship began"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rel_strt_dt\nExpanded Name: Relationship Start Date\nBusiness Meaning: This column records the date when the customer-to-account relationship was established, which is important for tracking account history.\nSynonyms: relationship start date start date of relationship\nSearch Phrases: relationship start date date relationship began\nSemantic Tags: customer relationship\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 2018-05-10 2019-06-15 2015-09-30 2021-03-15 2016-07-20\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_end_dt",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 8,
+      "null_pct": 80.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2024-01-01",
+        "2023-09-01"
+      ],
+      "expanded_name": "Relationship End Date",
+      "business_meaning": "This column indicates the date when the customer-to-account relationship ended, if applicable, helping to manage historical data.",
+      "synonyms": [
+        "relationship end date",
+        "end date of relationship"
+      ],
+      "semantic_tags": [
+        "customer",
+        "relationship"
+      ],
+      "search_phrases": [
+        "relationship end date",
+        "date relationship ended"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rel_end_dt\nExpanded Name: Relationship End Date\nBusiness Meaning: This column indicates the date when the customer-to-account relationship ended, if applicable, helping to manage historical data.\nSynonyms: relationship end date end date of relationship\nSearch Phrases: relationship end date date relationship ended\nSemantic Tags: customer relationship\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 2024-01-01 2023-09-01\nDistinct Count: 2\nNull Percent: 80.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "tax_resp_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "Tax Responsibility Indicator",
+      "business_meaning": "This column shows whether the customer is responsible for taxes related to the account, which is essential for compliance and reporting.",
+      "synonyms": [
+        "tax responsibility flag",
+        "tax indicator"
+      ],
+      "semantic_tags": [
+        "customer",
+        "account"
+      ],
+      "search_phrases": [
+        "tax responsibility indicator",
+        "tax status for account"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: tax_resp_ind\nExpanded Name: Tax Responsibility Indicator\nBusiness Meaning: This column shows whether the customer is responsible for taxes related to the account, which is essential for compliance and reporting.\nSynonyms: tax responsibility flag tax indicator\nSearch Phrases: tax responsibility indicator tax status for account\nSemantic Tags: customer account\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "benf_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "Beneficiary Indicator",
+      "business_meaning": "This column indicates whether the customer is designated as a beneficiary on the account, which affects account access and rights.",
+      "synonyms": [
+        "beneficiary flag",
+        "beneficiary status"
+      ],
+      "semantic_tags": [
+        "customer",
+        "account"
+      ],
+      "search_phrases": [
+        "beneficiary indicator",
+        "beneficiary status on account"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: benf_ind\nExpanded Name: Beneficiary Indicator\nBusiness Meaning: This column indicates whether the customer is designated as a beneficiary on the account, which affects account access and rights.\nSynonyms: beneficiary flag beneficiary status\nSearch Phrases: beneficiary indicator beneficiary status on account\nSemantic Tags: customer account\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "sig_auth_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "Signature Authorization Indicator",
+      "business_meaning": "This column indicates whether the customer has signature authority on the account, which is important for transaction approvals.",
+      "synonyms": [
+        "signature authority flag",
+        "signature authorization"
+      ],
+      "semantic_tags": [
+        "customer",
+        "authorization"
+      ],
+      "search_phrases": [
+        "signature authorization indicator",
+        "signature authority status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: sig_auth_ind\nExpanded Name: Signature Authorization Indicator\nBusiness Meaning: This column indicates whether the customer has signature authority on the account, which is important for transaction approvals.\nSynonyms: signature authority flag signature authorization\nSearch Phrases: signature authorization indicator signature authority status\nSemantic Tags: customer authorization\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "joint_acc_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "Joint Account Indicator",
+      "business_meaning": "This column specifies whether the account is a joint account, which affects ownership and access rights for multiple customers.",
+      "synonyms": [
+        "joint account flag",
+        "joint ownership indicator"
+      ],
+      "semantic_tags": [
+        "customer",
+        "account"
+      ],
+      "search_phrases": [
+        "joint account indicator",
+        "joint ownership status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: joint_acc_ind\nExpanded Name: Joint Account Indicator\nBusiness Meaning: This column specifies whether the account is a joint account, which affects ownership and access rights for multiple customers.\nSynonyms: joint account flag joint ownership indicator\nSearch Phrases: joint account indicator joint ownership status\nSemantic Tags: customer account\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CRM",
+        "CBS"
+      ],
+      "expanded_name": "Source System Code",
+      "business_meaning": "This column identifies the source system from which the relationship data was derived, aiding in data integrity and traceability.",
+      "synonyms": [
+        "source system identifier",
+        "system code"
+      ],
+      "semantic_tags": [
+        "system"
+      ],
+      "search_phrases": [
+        "source system code",
+        "origin of relationship data"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: Source System Code\nBusiness Meaning: This column identifies the source system from which the relationship data was derived, aiding in data integrity and traceability.\nSynonyms: source system identifier system code\nSearch Phrases: source system code origin of relationship data\nSemantic Tags: system\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: CRM CBS\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_src_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 4.0,
+      "sample_values": [
+        "SYS1",
+        "SYS2"
+      ],
+      "expanded_name": "Relationship Source Code",
+      "business_meaning": "This column indicates the source of the relationship data, which helps in understanding the context of the relationship.",
+      "synonyms": [
+        "relationship source identifier",
+        "source code"
+      ],
+      "semantic_tags": [
+        "system"
+      ],
+      "search_phrases": [
+        "relationship source code",
+        "origin of relationship information"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rel_src_cd\nExpanded Name: Relationship Source Code\nBusiness Meaning: This column indicates the source of the relationship data, which helps in understanding the context of the relationship.\nSynonyms: relationship source identifier source code\nSearch Phrases: relationship source code origin of relationship information\nSemantic Tags: system\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: SYS1 SYS2\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rec_eff_ts",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2024-01-01",
+        "2023-01-01",
+        "2022-01-01"
+      ],
+      "expanded_name": "Record Effective Timestamp",
+      "business_meaning": "This column captures the timestamp when the record became effective, which is crucial for tracking changes over time.",
+      "synonyms": [
+        "effective timestamp",
+        "record activation time"
+      ],
+      "semantic_tags": [
+        "record"
+      ],
+      "search_phrases": [
+        "record effective timestamp",
+        "when record became effective"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rec_eff_ts\nExpanded Name: Record Effective Timestamp\nBusiness Meaning: This column captures the timestamp when the record became effective, which is crucial for tracking changes over time.\nSynonyms: effective timestamp record activation time\nSearch Phrases: record effective timestamp when record became effective\nSemantic Tags: record\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 2024-01-01 2023-01-01 2022-01-01\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rec_exp_ts",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "9999-12-31",
+        "2024-01-01",
+        "2023-09-01"
+      ],
+      "expanded_name": "Record Expiry Timestamp",
+      "business_meaning": "This column indicates when the record will expire, helping to manage the lifecycle of the relationship data.",
+      "synonyms": [
+        "expiry timestamp",
+        "record expiration time"
+      ],
+      "semantic_tags": [
+        "record"
+      ],
+      "search_phrases": [
+        "record expiry timestamp",
+        "when record will expire"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rec_exp_ts\nExpanded Name: Record Expiry Timestamp\nBusiness Meaning: This column indicates when the record will expire, helping to manage the lifecycle of the relationship data.\nSynonyms: expiry timestamp record expiration time\nSearch Phrases: record expiry timestamp when record will expire\nSemantic Tags: record\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 9999-12-31 2024-01-01 2023-09-01\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "curr_rec_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "Current Record Indicator",
+      "business_meaning": "This column shows whether the record is the current version, which is important for maintaining accurate data.",
+      "synonyms": [
+        "current record flag",
+        "active record indicator"
+      ],
+      "semantic_tags": [
+        "record"
+      ],
+      "search_phrases": [
+        "current record indicator",
+        "active record status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: curr_rec_ind\nExpanded Name: Current Record Indicator\nBusiness Meaning: This column shows whether the record is the current version, which is important for maintaining accurate data.\nSynonyms: current record flag active record indicator\nSearch Phrases: current record indicator active record status\nSemantic Tags: record\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "hash_val",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.0,
+      "sample_values": [
+        "hrel001",
+        "hrel002",
+        "hrel003",
+        "hrel004",
+        "hrel005"
+      ],
+      "expanded_name": "Hash Value",
+      "business_meaning": "This column contains a hash value for the record, which is used for data integrity checks and ensuring the uniqueness of records.",
+      "synonyms": [
+        "hash code",
+        "record hash"
+      ],
+      "semantic_tags": [
+        "record"
+      ],
+      "search_phrases": [
+        "hash value",
+        "data integrity hash"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: hash_val\nExpanded Name: Hash Value\nBusiness Meaning: This column contains a hash value for the record, which is used for data integrity checks and ensuring the uniqueness of records.\nSynonyms: hash code record hash\nSearch Phrases: hash value data integrity hash\nSemantic Tags: record\nTable: cuac\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: hrel001 hrel002 hrel003 hrel004 hrel005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "cc_txn_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 6.1,
+      "sample_values": [
+        "CCTXN1",
+        "CCTXN2",
+        "CCTXN3",
+        "CCTXN4",
+        "CCTXN5"
+      ],
+      "expanded_name": "Credit Card Transaction ID",
+      "business_meaning": "This column stores unique identifiers for each credit card transaction. It is essential for tracking and referencing specific transactions in the system.",
+      "synonyms": [
+        "transaction ID",
+        "txn ID",
+        "credit card transaction identifier"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "credit card transaction ID",
+        "unique transaction identifier"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cc_txn_id\nExpanded Name: Credit Card Transaction ID\nBusiness Meaning: This column stores unique identifiers for each credit card transaction. It is essential for tracking and referencing specific transactions in the system.\nSynonyms: transaction ID txn ID credit card transaction identifier\nSearch Phrases: credit card transaction ID unique transaction identifier\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CCTXN1 CCTXN2 CCTXN3 CCTXN4 CCTXN5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "cc_acc_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 9.0,
+      "sample_values": [
+        "CCACC3001",
+        "CCACC3002",
+        "CCACC3003",
+        "CCACC3004",
+        "CCACC3005"
+      ],
+      "expanded_name": "Credit Card Account ID",
+      "business_meaning": "This column contains the unique identifier for the credit card account associated with the transaction. It links the transaction to the specific account holder.",
+      "synonyms": [
+        "account ID",
+        "credit card account number"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "credit card account ID",
+        "account identifier"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cc_acc_id\nExpanded Name: Credit Card Account ID\nBusiness Meaning: This column contains the unique identifier for the credit card account associated with the transaction. It links the transaction to the specific account holder.\nSynonyms: account ID credit card account number\nSearch Phrases: credit card account ID account identifier\nSemantic Tags: account\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CCACC3001 CCACC3002 CCACC3003 CCACC3004 CCACC3005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "cst_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 8.0,
+      "sample_values": [
+        "CUST1001",
+        "CUST1002",
+        "CUST1003",
+        "CUST1004",
+        "CUST1005"
+      ],
+      "expanded_name": "Customer ID",
+      "business_meaning": "This column holds the unique identifier for the customer who made the transaction. It is used to associate transactions with customer profiles.",
+      "synonyms": [
+        "customer identifier",
+        "customer number"
+      ],
+      "semantic_tags": [
+        "customer"
+      ],
+      "search_phrases": [
+        "customer ID",
+        "customer unique identifier"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: cst_id\nExpanded Name: Customer ID\nBusiness Meaning: This column holds the unique identifier for the customer who made the transaction. It is used to associate transactions with customer profiles.\nSynonyms: customer identifier customer number\nSearch Phrases: customer ID customer unique identifier\nSemantic Tags: customer\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CUST1001 CUST1002 CUST1003 CUST1004 CUST1005\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "card_nbr",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "4532123412341001",
+        "4532123412341002",
+        "4532123412341003",
+        "4532123412341004",
+        "4532123412341005"
+      ],
+      "expanded_name": "Card Number",
+      "business_meaning": "This column contains the credit card number used for the transaction. It is crucial for processing payments and identifying the cardholder.",
+      "synonyms": [
+        "credit card number",
+        "card number"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "credit card number",
+        "card number used in transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: card_nbr\nExpanded Name: Card Number\nBusiness Meaning: This column contains the credit card number used for the transaction. It is crucial for processing payments and identifying the cardholder.\nSynonyms: credit card number card number\nSearch Phrases: credit card number card number used in transaction\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 4532123412341001 4532123412341002 4532123412341003 4532123412341004 4532123412341005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "card_hldr_flg",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "P",
+        "S"
+      ],
+      "expanded_name": "Card Holder Flag",
+      "business_meaning": "This column indicates whether the transaction was made by the cardholder or an authorized user. It helps in identifying the legitimacy of the transaction.",
+      "synonyms": [
+        "cardholder indicator",
+        "holder flag"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "card holder flag",
+        "transaction made by cardholder"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: card_hldr_flg\nExpanded Name: Card Holder Flag\nBusiness Meaning: This column indicates whether the transaction was made by the cardholder or an authorized user. It helps in identifying the legitimacy of the transaction.\nSynonyms: cardholder indicator holder flag\nSearch Phrases: card holder flag transaction made by cardholder\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: P S\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "mrch_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 5.0,
+      "sample_values": [
+        "MR101",
+        "MR102",
+        "MR103",
+        "MR104",
+        "MR105"
+      ],
+      "expanded_name": "Merchant ID",
+      "business_meaning": "This column stores the unique identifier for the merchant where the transaction took place. It is used for tracking merchant-related transactions.",
+      "synonyms": [
+        "merchant identifier",
+        "merchant number"
+      ],
+      "semantic_tags": [
+        "merchant"
+      ],
+      "search_phrases": [
+        "merchant ID",
+        "merchant unique identifier"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: mrch_id\nExpanded Name: Merchant ID\nBusiness Meaning: This column stores the unique identifier for the merchant where the transaction took place. It is used for tracking merchant-related transactions.\nSynonyms: merchant identifier merchant number\nSearch Phrases: merchant ID merchant unique identifier\nSemantic Tags: merchant\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: MR101 MR102 MR103 MR104 MR105\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "txn_amt",
+      "data_type": "float64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "1250.55",
+        "980.2",
+        "2200.0",
+        "150.75",
+        "7500.99"
+      ],
+      "expanded_name": "Transaction Amount",
+      "business_meaning": "This column represents the amount of money involved in the transaction. It is critical for financial reporting and account balance calculations.",
+      "synonyms": [
+        "transaction value",
+        "amount"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "amount"
+      ],
+      "search_phrases": [
+        "transaction amount",
+        "amount of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: txn_amt\nExpanded Name: Transaction Amount\nBusiness Meaning: This column represents the amount of money involved in the transaction. It is critical for financial reporting and account balance calculations.\nSynonyms: transaction value amount\nSearch Phrases: transaction amount amount of transaction\nSemantic Tags: transaction amount\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 1250.55 980.2 2200.0 150.75 7500.99\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "txn_ccy",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "INR",
+        "USD",
+        "AUD"
+      ],
+      "expanded_name": "Transaction Currency",
+      "business_meaning": "This column indicates the currency in which the transaction was conducted. It is important for currency conversion and reporting.",
+      "synonyms": [
+        "currency type",
+        "transaction currency"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "currency"
+      ],
+      "search_phrases": [
+        "transaction currency",
+        "currency of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: txn_ccy\nExpanded Name: Transaction Currency\nBusiness Meaning: This column indicates the currency in which the transaction was conducted. It is important for currency conversion and reporting.\nSynonyms: currency type transaction currency\nSearch Phrases: transaction currency currency of transaction\nSemantic Tags: transaction currency\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: INR USD AUD\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "txn_ts",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 19.0,
+      "sample_values": [
+        "2025-01-10 10:15:00",
+        "2025-01-12 14:10:00",
+        "2025-01-13 09:20:00",
+        "2025-01-14 18:45:00",
+        "2025-01-15 11:30:00"
+      ],
+      "expanded_name": "Transaction Timestamp",
+      "business_meaning": "This column records the exact date and time when the transaction occurred. It is essential for auditing and transaction history tracking.",
+      "synonyms": [
+        "transaction date and time",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "date"
+      ],
+      "search_phrases": [
+        "transaction timestamp",
+        "date and time of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: txn_ts\nExpanded Name: Transaction Timestamp\nBusiness Meaning: This column records the exact date and time when the transaction occurred. It is essential for auditing and transaction history tracking.\nSynonyms: transaction date and time timestamp\nSearch Phrases: transaction timestamp date and time of transaction\nSemantic Tags: transaction date\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 2025-01-10 10:15:00 2025-01-12 14:10:00 2025-01-13 09:20:00 2025-01-14 18:45:00 2025-01-15 11:30:00\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "pst_dt",
+      "data_type": "object",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2025-01-11",
+        "2025-01-13",
+        "2025-01-15",
+        "2025-01-16",
+        "2025-01-18"
+      ],
+      "expanded_name": "Posting Date",
+      "business_meaning": "This column indicates the date when the transaction was posted to the account. It is important for understanding the timing of account updates.",
+      "synonyms": [
+        "posting date",
+        "date posted"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "date"
+      ],
+      "search_phrases": [
+        "posting date",
+        "date when transaction was posted"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: pst_dt\nExpanded Name: Posting Date\nBusiness Meaning: This column indicates the date when the transaction was posted to the account. It is important for understanding the timing of account updates.\nSynonyms: posting date date posted\nSearch Phrases: posting date date when transaction was posted\nSemantic Tags: transaction date\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 2025-01-11 2025-01-13 2025-01-15 2025-01-16 2025-01-18\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "auth_cd",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "456123",
+        "785412",
+        "658741",
+        "741258",
+        "963852"
+      ],
+      "expanded_name": "Authorization Code",
+      "business_meaning": "This column contains the code generated during the authorization process of the transaction. It is used to verify that the transaction was approved.",
+      "synonyms": [
+        "authorization number",
+        "auth code"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "authorization code",
+        "code for transaction approval"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: auth_cd\nExpanded Name: Authorization Code\nBusiness Meaning: This column contains the code generated during the authorization process of the transaction. It is used to verify that the transaction was approved.\nSynonyms: authorization number auth code\nSearch Phrases: authorization code code for transaction approval\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 456123 785412 658741 741258 963852\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "mcc_cd",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "5411",
+        "5732",
+        "5999",
+        "4812",
+        "7011"
+      ],
+      "expanded_name": "Merchant Category Code",
+      "business_meaning": "This column stores the code that classifies the type of merchant where the transaction occurred. It is useful for categorizing spending.",
+      "synonyms": [
+        "merchant category",
+        "merchant classification code"
+      ],
+      "semantic_tags": [
+        "merchant"
+      ],
+      "search_phrases": [
+        "merchant category code",
+        "MCC for transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: mcc_cd\nExpanded Name: Merchant Category Code\nBusiness Meaning: This column stores the code that classifies the type of merchant where the transaction occurred. It is useful for categorizing spending.\nSynonyms: merchant category merchant classification code\nSearch Phrases: merchant category code MCC for transaction\nSemantic Tags: merchant\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 5411 5732 5999 4812 7011\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "txn_st_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "APP",
+        "DEC",
+        "PND"
+      ],
+      "expanded_name": "Transaction Status Code",
+      "business_meaning": "This column indicates the current status of the transaction, such as approved, declined, or pending. It is important for transaction management.",
+      "synonyms": [
+        "status code",
+        "transaction status"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "status"
+      ],
+      "search_phrases": [
+        "transaction status code",
+        "current status of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: txn_st_cd\nExpanded Name: Transaction Status Code\nBusiness Meaning: This column indicates the current status of the transaction, such as approved, declined, or pending. It is important for transaction management.\nSynonyms: status code transaction status\nSearch Phrases: transaction status code current status of transaction\nSemantic Tags: transaction status\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: APP DEC PND\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "dr_cr_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "DR",
+        "CR"
+      ],
+      "expanded_name": "Debit/Credit Indicator",
+      "business_meaning": "This column indicates whether the transaction is a debit or a credit. It is essential for understanding the impact on the account balance.",
+      "synonyms": [
+        "debit credit flag",
+        "transaction type indicator"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "debit credit indicator",
+        "type of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: dr_cr_ind\nExpanded Name: Debit/Credit Indicator\nBusiness Meaning: This column indicates whether the transaction is a debit or a credit. It is essential for understanding the impact on the account balance.\nSynonyms: debit credit flag transaction type indicator\nSearch Phrases: debit credit indicator type of transaction\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: DR CR\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "geo_ctry_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "IN",
+        "US",
+        "AU"
+      ],
+      "expanded_name": "Geographical Country Code",
+      "business_meaning": "This column stores the code representing the country where the transaction took place. It is useful for geographical analysis of transactions.",
+      "synonyms": [
+        "country code",
+        "geographical code"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "country"
+      ],
+      "search_phrases": [
+        "country code of transaction",
+        "geographical country code"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: geo_ctry_cd\nExpanded Name: Geographical Country Code\nBusiness Meaning: This column stores the code representing the country where the transaction took place. It is useful for geographical analysis of transactions.\nSynonyms: country code geographical code\nSearch Phrases: country code of transaction geographical country code\nSemantic Tags: transaction country\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: IN US AU\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "chnl_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "POS",
+        "WEB",
+        "ATM"
+      ],
+      "expanded_name": "Channel Code",
+      "business_meaning": "This column indicates the channel through which the transaction was made, such as point of sale, web, or ATM. It helps in analyzing transaction channels.",
+      "synonyms": [
+        "channel identifier",
+        "transaction channel"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "channel"
+      ],
+      "search_phrases": [
+        "channel code",
+        "transaction channel type"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: chnl_cd\nExpanded Name: Channel Code\nBusiness Meaning: This column indicates the channel through which the transaction was made, such as point of sale, web, or ATM. It helps in analyzing transaction channels.\nSynonyms: channel identifier transaction channel\nSearch Phrases: channel code transaction channel type\nSemantic Tags: transaction channel\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: POS WEB ATM\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "pos_ent_typ",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 4.0,
+      "sample_values": [
+        "CHIP",
+        "NFC",
+        "SWIPE"
+      ],
+      "expanded_name": "Point of Sale Entry Type",
+      "business_meaning": "This column describes the method used to enter the transaction at the point of sale, such as chip, NFC, or swipe. It is important for understanding transaction security.",
+      "synonyms": [
+        "entry method",
+        "transaction entry type"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "point of sale entry type",
+        "method of transaction entry"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: pos_ent_typ\nExpanded Name: Point of Sale Entry Type\nBusiness Meaning: This column describes the method used to enter the transaction at the point of sale, such as chip, NFC, or swipe. It is important for understanding transaction security.\nSynonyms: entry method transaction entry type\nSearch Phrases: point of sale entry type method of transaction entry\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CHIP NFC SWIPE\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "rev_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "Reversal Indicator",
+      "business_meaning": "This column indicates whether the transaction has been reversed. It is important for tracking adjustments and corrections in transaction records.",
+      "synonyms": [
+        "reversal flag",
+        "transaction reversal indicator"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "reversal indicator",
+        "transaction reversal status"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rev_ind\nExpanded Name: Reversal Indicator\nBusiness Meaning: This column indicates whether the transaction has been reversed. It is important for tracking adjustments and corrections in transaction records.\nSynonyms: reversal flag transaction reversal indicator\nSearch Phrases: reversal indicator transaction reversal status\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "frd_chk_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "Fraud Check Indicator",
+      "business_meaning": "This column indicates whether a fraud check was performed on the transaction. It is crucial for risk management and fraud prevention.",
+      "synonyms": [
+        "fraud flag",
+        "fraud check status"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "fraud check indicator",
+        "status of fraud check"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: frd_chk_ind\nExpanded Name: Fraud Check Indicator\nBusiness Meaning: This column indicates whether a fraud check was performed on the transaction. It is crucial for risk management and fraud prevention.\nSynonyms: fraud flag fraud check status\nSearch Phrases: fraud check indicator status of fraud check\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "rwrd_pts",
+      "data_type": "int64",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "120",
+        "98",
+        "0",
+        "15",
+        "500"
+      ],
+      "expanded_name": "Reward Points",
+      "business_meaning": "This column indicates the number of reward points earned from the transaction. It is important for customer loyalty programs and rewards tracking.",
+      "synonyms": [
+        "points earned",
+        "reward points"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "reward"
+      ],
+      "search_phrases": [
+        "reward points",
+        "points from transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rwrd_pts\nExpanded Name: Reward Points\nBusiness Meaning: This column indicates the number of reward points earned from the transaction. It is important for customer loyalty programs and rewards tracking.\nSynonyms: points earned reward points\nSearch Phrases: reward points points from transaction\nSemantic Tags: transaction reward\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 120 98 0 15 500\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CCS",
+        "PAY"
+      ],
+      "expanded_name": "Source System Code",
+      "business_meaning": "This column identifies the source system from which the transaction data was originated. It is important for data integration and system tracking.",
+      "synonyms": [
+        "source system identifier",
+        "system code"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "source system code",
+        "origin of transaction data"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: Source System Code\nBusiness Meaning: This column identifies the source system from which the transaction data was originated. It is important for data integration and system tracking.\nSynonyms: source system identifier system code\nSearch Phrases: source system code origin of transaction data\nSemantic Tags: transaction\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CCS PAY\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "load_ts",
+      "data_type": "object",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 19.0,
+      "sample_values": [
+        "2025-01-11 01:00:00",
+        "2025-01-13 01:00:00",
+        "2025-01-15 01:00:00",
+        "2025-01-16 01:00:00",
+        "2025-01-18 01:00:00"
+      ],
+      "expanded_name": "Load Timestamp",
+      "business_meaning": "This column records the date and time when the transaction data was loaded into the system. It is important for data management and auditing.",
+      "synonyms": [
+        "data load timestamp",
+        "load date and time"
+      ],
+      "semantic_tags": [
+        "transaction",
+        "date"
+      ],
+      "search_phrases": [
+        "load timestamp",
+        "date and time of data load"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: load_ts\nExpanded Name: Load Timestamp\nBusiness Meaning: This column records the date and time when the transaction data was loaded into the system. It is important for data management and auditing.\nSynonyms: data load timestamp load date and time\nSearch Phrases: load timestamp date and time of data load\nSemantic Tags: transaction date\nTable: cc_txns\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 2025-01-11 01:00:00 2025-01-13 01:00:00 2025-01-15 01:00:00 2025-01-16 01:00:00 2025-01-18 01:00:00\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "dda_txn_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.1,
+      "sample_values": [
+        "DDATXN1",
+        "DDATXN2",
+        "DDATXN3",
+        "DDATXN4",
+        "DDATXN5"
+      ],
+      "expanded_name": "Demand Deposit Transaction ID",
+      "business_meaning": "This column uniquely identifies each transaction in the demand deposit account. It is essential for tracking and referencing specific transactions.",
+      "synonyms": [
+        "transaction ID",
+        "txn ID",
+        "transaction identifier"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "demand deposit transaction ID",
+        "transaction identifier for DDA"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: dda_txn_id\nExpanded Name: Demand Deposit Transaction ID\nBusiness Meaning: This column uniquely identifies each transaction in the demand deposit account. It is essential for tracking and referencing specific transactions.\nSynonyms: transaction ID txn ID transaction identifier\nSearch Phrases: demand deposit transaction ID transaction identifier for DDA\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: DDATXN1 DDATXN2 DDATXN3 DDATXN4 DDATXN5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "dda_acc_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "DDAACC4001",
+        "DDAACC4002",
+        "DDAACC4003",
+        "DDAACC4004",
+        "DDAACC4005"
+      ],
+      "expanded_name": "Demand Deposit Account ID",
+      "business_meaning": "This column represents the unique identifier for each demand deposit account. It links transactions to specific customer accounts.",
+      "synonyms": [
+        "account ID",
+        "DDA account number",
+        "account identifier"
+      ],
+      "semantic_tags": [
+        "account"
+      ],
+      "search_phrases": [
+        "demand deposit account ID",
+        "account identifier for DDA"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: dda_acc_id\nExpanded Name: Demand Deposit Account ID\nBusiness Meaning: This column represents the unique identifier for each demand deposit account. It links transactions to specific customer accounts.\nSynonyms: account ID DDA account number account identifier\nSearch Phrases: demand deposit account ID account identifier for DDA\nSemantic Tags: account\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: DDAACC4001 DDAACC4002 DDAACC4003 DDAACC4004 DDAACC4005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "txn_amt",
+      "data_type": "float64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "2500.75",
+        "1200.0",
+        "5600.25",
+        "780.9",
+        "9500.0"
+      ],
+      "expanded_name": "Transaction Amount",
+      "business_meaning": "This column records the amount of money involved in each transaction. It is crucial for calculating balances and financial reporting.",
+      "synonyms": [
+        "amount",
+        "transaction value",
+        "txn amount"
+      ],
+      "semantic_tags": [
+        "amount",
+        "transaction"
+      ],
+      "search_phrases": [
+        "transaction amount",
+        "amount of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: txn_amt\nExpanded Name: Transaction Amount\nBusiness Meaning: This column records the amount of money involved in each transaction. It is crucial for calculating balances and financial reporting.\nSynonyms: amount transaction value txn amount\nSearch Phrases: transaction amount amount of transaction\nSemantic Tags: amount transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 2500.75 1200.0 5600.25 780.9 9500.0\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "txn_dt",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2025-01-10",
+        "2025-01-11",
+        "2025-01-12",
+        "2025-01-13",
+        "2025-01-14"
+      ],
+      "expanded_name": "Transaction Date",
+      "business_meaning": "This column indicates the date when the transaction occurred. It is important for tracking transaction history and generating statements.",
+      "synonyms": [
+        "date of transaction",
+        "txn date",
+        "transaction date"
+      ],
+      "semantic_tags": [
+        "date",
+        "transaction"
+      ],
+      "search_phrases": [
+        "transaction date",
+        "date of the transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: txn_dt\nExpanded Name: Transaction Date\nBusiness Meaning: This column indicates the date when the transaction occurred. It is important for tracking transaction history and generating statements.\nSynonyms: date of transaction txn date transaction date\nSearch Phrases: transaction date date of the transaction\nSemantic Tags: date transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 2025-01-10 2025-01-11 2025-01-12 2025-01-13 2025-01-14\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "val_dt",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2025-01-10",
+        "2025-01-11",
+        "2025-01-12",
+        "2025-01-13",
+        "2025-01-14"
+      ],
+      "expanded_name": "Value Date",
+      "business_meaning": "This column specifies the date on which the transaction amount is considered effective for interest calculations or balance updates.",
+      "synonyms": [
+        "effective date",
+        "value date",
+        "valuation date"
+      ],
+      "semantic_tags": [
+        "date",
+        "transaction"
+      ],
+      "search_phrases": [
+        "value date",
+        "effective date of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: val_dt\nExpanded Name: Value Date\nBusiness Meaning: This column specifies the date on which the transaction amount is considered effective for interest calculations or balance updates.\nSynonyms: effective date value date valuation date\nSearch Phrases: value date effective date of transaction\nSemantic Tags: date transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 2025-01-10 2025-01-11 2025-01-12 2025-01-13 2025-01-14\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "txn_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "DEP",
+        "WDL",
+        "TRF"
+      ],
+      "expanded_name": "Transaction Code",
+      "business_meaning": "This column categorizes the type of transaction, such as deposit, withdrawal, or transfer. It helps in identifying the nature of each transaction.",
+      "synonyms": [
+        "transaction type code",
+        "txn code",
+        "code for transaction"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "transaction code",
+        "type of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: txn_cd\nExpanded Name: Transaction Code\nBusiness Meaning: This column categorizes the type of transaction, such as deposit, withdrawal, or transfer. It helps in identifying the nature of each transaction.\nSynonyms: transaction type code txn code code for transaction\nSearch Phrases: transaction code type of transaction\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: DEP WDL TRF\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "txn_desc",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 14.9,
+      "sample_values": [
+        "Salary credit",
+        "Cash withdrawal",
+        "Online transfer",
+        "Cash deposit",
+        "Cheque withdrawal"
+      ],
+      "expanded_name": "Transaction Description",
+      "business_meaning": "This column provides a brief description of the transaction, offering context about the nature of the transaction for customer statements.",
+      "synonyms": [
+        "transaction details",
+        "txn description",
+        "description of transaction"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "transaction description",
+        "details of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: txn_desc\nExpanded Name: Transaction Description\nBusiness Meaning: This column provides a brief description of the transaction, offering context about the nature of the transaction for customer statements.\nSynonyms: transaction details txn description description of transaction\nSearch Phrases: transaction description details of transaction\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: Salary credit Cash withdrawal Online transfer Cash deposit Cheque withdrawal\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "dr_cr_flg",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "CR",
+        "DR"
+      ],
+      "expanded_name": "Debit/Credit Flag",
+      "business_meaning": "This column indicates whether the transaction is a debit (withdrawal) or credit (deposit). It is essential for understanding the impact on account balances.",
+      "synonyms": [
+        "debit credit indicator",
+        "dr/cr flag",
+        "transaction type indicator"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "debit credit flag",
+        "indication of debit or credit"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: dr_cr_flg\nExpanded Name: Debit/Credit Flag\nBusiness Meaning: This column indicates whether the transaction is a debit (withdrawal) or credit (deposit). It is essential for understanding the impact on account balances.\nSynonyms: debit credit indicator dr/cr flag transaction type indicator\nSearch Phrases: debit credit flag indication of debit or credit\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: CR DR\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "bal_aftr_txn",
+      "data_type": "float64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "45200.5",
+        "18200.0",
+        "90500.1",
+        "13200.45",
+        "210500.0"
+      ],
+      "expanded_name": "Balance After Transaction",
+      "business_meaning": "This column shows the account balance immediately following the transaction. It is critical for account management and customer inquiries.",
+      "synonyms": [
+        "post-transaction balance",
+        "balance after txn",
+        "account balance after transaction"
+      ],
+      "semantic_tags": [
+        "balance"
+      ],
+      "search_phrases": [
+        "balance after transaction",
+        "post-transaction account balance"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: bal_aftr_txn\nExpanded Name: Balance After Transaction\nBusiness Meaning: This column shows the account balance immediately following the transaction. It is critical for account management and customer inquiries.\nSynonyms: post-transaction balance balance after txn account balance after transaction\nSearch Phrases: balance after transaction post-transaction account balance\nSemantic Tags: balance\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 45200.5 18200.0 90500.1 13200.45 210500.0\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "chnl_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.3,
+      "sample_values": [
+        "MB",
+        "ATM",
+        "IB"
+      ],
+      "expanded_name": "Channel Code",
+      "business_meaning": "This column identifies the channel through which the transaction was conducted, such as mobile banking, ATM, or internet banking.",
+      "synonyms": [
+        "transaction channel",
+        "channel identifier",
+        "channel code"
+      ],
+      "semantic_tags": [
+        "channel",
+        "transaction"
+      ],
+      "search_phrases": [
+        "channel code for transaction",
+        "transaction channel identifier"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: chnl_cd\nExpanded Name: Channel Code\nBusiness Meaning: This column identifies the channel through which the transaction was conducted, such as mobile banking, ATM, or internet banking.\nSynonyms: transaction channel channel identifier channel code\nSearch Phrases: channel code for transaction transaction channel identifier\nSemantic Tags: channel transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: MB ATM IB\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "atm_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 6.0,
+      "sample_values": [
+        "ATM101",
+        "ATM102",
+        "ATM103",
+        "ATM104",
+        "ATM105"
+      ],
+      "expanded_name": "ATM ID",
+      "business_meaning": "This column records the unique identifier for the ATM used in the transaction. It is useful for tracking ATM-related transactions.",
+      "synonyms": [
+        "ATM identifier",
+        "ATM number",
+        "ATM code"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "ATM ID",
+        "identifier for ATM used"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: atm_id\nExpanded Name: ATM ID\nBusiness Meaning: This column records the unique identifier for the ATM used in the transaction. It is useful for tracking ATM-related transactions.\nSynonyms: ATM identifier ATM number ATM code\nSearch Phrases: ATM ID identifier for ATM used\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: ATM101 ATM102 ATM103 ATM104 ATM105\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "geo_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "BLR",
+        "MUM",
+        "SYD"
+      ],
+      "expanded_name": "Geographical Code",
+      "business_meaning": "This column indicates the geographical location associated with the transaction, which can help in analyzing transaction patterns by region.",
+      "synonyms": [
+        "location code",
+        "geo identifier",
+        "geographical identifier"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "geographical code",
+        "location of transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: geo_cd\nExpanded Name: Geographical Code\nBusiness Meaning: This column indicates the geographical location associated with the transaction, which can help in analyzing transaction patterns by region.\nSynonyms: location code geo identifier geographical identifier\nSearch Phrases: geographical code location of transaction\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: BLR MUM SYD\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "fee_amt",
+      "data_type": "int64",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "0",
+        "15",
+        "10",
+        "25",
+        "5"
+      ],
+      "expanded_name": "Fee Amount",
+      "business_meaning": "This column records any fees charged for the transaction. It is important for transparency and customer awareness regarding transaction costs.",
+      "synonyms": [
+        "transaction fee",
+        "fee charged",
+        "amount of fee"
+      ],
+      "semantic_tags": [
+        "fee",
+        "transaction"
+      ],
+      "search_phrases": [
+        "fee amount for transaction",
+        "transaction fee charged"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: fee_amt\nExpanded Name: Fee Amount\nBusiness Meaning: This column records any fees charged for the transaction. It is important for transparency and customer awareness regarding transaction costs.\nSynonyms: transaction fee fee charged amount of fee\nSearch Phrases: fee amount for transaction transaction fee charged\nSemantic Tags: fee transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 0 15 10 25 5\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "tax_amt",
+      "data_type": "float64",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "0.0",
+        "2.7",
+        "1.8",
+        "4.5",
+        "0.9"
+      ],
+      "expanded_name": "Tax Amount",
+      "business_meaning": "This column indicates any tax applied to the transaction amount. It is relevant for compliance and financial reporting.",
+      "synonyms": [
+        "transaction tax",
+        "tax charged",
+        "amount of tax"
+      ],
+      "semantic_tags": [
+        "tax",
+        "transaction"
+      ],
+      "search_phrases": [
+        "tax amount for transaction",
+        "transaction tax charged"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: tax_amt\nExpanded Name: Tax Amount\nBusiness Meaning: This column indicates any tax applied to the transaction amount. It is relevant for compliance and financial reporting.\nSynonyms: transaction tax tax charged amount of tax\nSearch Phrases: tax amount for transaction transaction tax charged\nSemantic Tags: tax transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 0.0 2.7 1.8 4.5 0.9\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "rvsl_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "Reversal Indicator",
+      "business_meaning": "This column indicates whether the transaction is a reversal of a previous transaction. It is important for maintaining accurate transaction records.",
+      "synonyms": [
+        "reversal flag",
+        "reversal indicator",
+        "txn reversal indicator"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "reversal indicator",
+        "indication of transaction reversal"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rvsl_ind\nExpanded Name: Reversal Indicator\nBusiness Meaning: This column indicates whether the transaction is a reversal of a previous transaction. It is important for maintaining accurate transaction records.\nSynonyms: reversal flag reversal indicator txn reversal indicator\nSearch Phrases: reversal indicator indication of transaction reversal\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "rel_txn_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.0,
+      "sample_values": [
+        "REL9001",
+        "REL9002",
+        "REL9003",
+        "REL9004",
+        "REL9005"
+      ],
+      "expanded_name": "Related Transaction ID",
+      "business_meaning": "This column identifies any related transactions, which can be useful for tracking linked transactions such as refunds or adjustments.",
+      "synonyms": [
+        "related txn ID",
+        "associated transaction ID",
+        "linked transaction ID"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "related transaction ID",
+        "ID of associated transaction"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: rel_txn_id\nExpanded Name: Related Transaction ID\nBusiness Meaning: This column identifies any related transactions, which can be useful for tracking linked transactions such as refunds or adjustments.\nSynonyms: related txn ID associated transaction ID linked transaction ID\nSearch Phrases: related transaction ID ID of associated transaction\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: REL9001 REL9002 REL9003 REL9004 REL9005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "curr_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "INR",
+        "AUD",
+        "USD"
+      ],
+      "expanded_name": "Currency Code",
+      "business_meaning": "This column specifies the currency in which the transaction was conducted. It is essential for multi-currency account management.",
+      "synonyms": [
+        "currency type",
+        "currency identifier",
+        "currency code"
+      ],
+      "semantic_tags": [
+        "currency",
+        "transaction"
+      ],
+      "search_phrases": [
+        "currency code for transaction",
+        "type of currency used"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: curr_cd\nExpanded Name: Currency Code\nBusiness Meaning: This column specifies the currency in which the transaction was conducted. It is essential for multi-currency account management.\nSynonyms: currency type currency identifier currency code\nSearch Phrases: currency code for transaction type of currency used\nSemantic Tags: currency transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: INR AUD USD\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "DDA",
+        "CBS"
+      ],
+      "expanded_name": "Source System Code",
+      "business_meaning": "This column indicates the source system from which the transaction data was generated. It is important for data integrity and system tracking.",
+      "synonyms": [
+        "source system",
+        "system code",
+        "data source identifier"
+      ],
+      "semantic_tags": [
+        "system",
+        "transaction"
+      ],
+      "search_phrases": [
+        "source system code",
+        "system from which transaction data originates"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: Source System Code\nBusiness Meaning: This column indicates the source system from which the transaction data was generated. It is important for data integrity and system tracking.\nSynonyms: source system system code data source identifier\nSearch Phrases: source system code system from which transaction data originates\nSemantic Tags: system transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: DDA CBS\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "batch_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 6.0,
+      "sample_values": [
+        "BAT101",
+        "BAT102",
+        "BAT103",
+        "BAT104",
+        "BAT105"
+      ],
+      "expanded_name": "Batch ID",
+      "business_meaning": "This column represents the unique identifier for the batch of transactions processed together. It is useful for batch processing and reconciliation.",
+      "synonyms": [
+        "batch number",
+        "batch identifier",
+        "transaction batch ID"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "batch ID for transactions",
+        "identifier for batch processed transactions"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: batch_id\nExpanded Name: Batch ID\nBusiness Meaning: This column represents the unique identifier for the batch of transactions processed together. It is useful for batch processing and reconciliation.\nSynonyms: batch number batch identifier transaction batch ID\nSearch Phrases: batch ID for transactions identifier for batch processed transactions\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: BAT101 BAT102 BAT103 BAT104 BAT105\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "load_ts",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 19.0,
+      "sample_values": [
+        "2025-01-10 01:00:00",
+        "2025-01-11 01:00:00",
+        "2025-01-12 01:00:00",
+        "2025-01-13 01:00:00",
+        "2025-01-14 01:00:00"
+      ],
+      "expanded_name": "Load Timestamp",
+      "business_meaning": "This column records the timestamp when the transaction data was loaded into the system. It is important for data auditing and tracking.",
+      "synonyms": [
+        "load time",
+        "timestamp of load",
+        "data load timestamp"
+      ],
+      "semantic_tags": [
+        "transaction"
+      ],
+      "search_phrases": [
+        "load timestamp",
+        "timestamp when data was loaded"
+      ],
+      "enriched_by": "openai:gpt-4o-mini",
+      "semantic_text": "Column Name: load_ts\nExpanded Name: Load Timestamp\nBusiness Meaning: This column records the timestamp when the transaction data was loaded into the system. It is important for data auditing and tracking.\nSynonyms: load time timestamp of load data load timestamp\nSearch Phrases: load timestamp timestamp when data was loaded\nSemantic Tags: transaction\nTable: dda_txns\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 2025-01-10 01:00:00 2025-01-11 01:00:00 2025-01-12 01:00:00 2025-01-13 01:00:00 2025-01-14 01:00:00\nDistinct Count: 10\nNull Percent: 0.0"
+    }
+  ]
+}

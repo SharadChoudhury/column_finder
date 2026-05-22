@@ -8,6 +8,11 @@ Add Confluence docs to enable RAG on top of them + dbt data knowledge
 source "/Users/sharadchoudhury/DE Projects and Resources/Projects/banking_semantic/.venv/bin/activate"
 .venv/bin/python -u app.py   
 
+to enrich:
+export OPENAI_API_KEY="<key>"
+python semantic_column_finder.py enrich --provider openai
+
+
 Enhancements:
 1. provide the spark catalog csv to the agent to decide an update the code if required. Add the synonyms.json from office laptop.
 2. Below json has to be enriched using text extraction from curated data library page.  

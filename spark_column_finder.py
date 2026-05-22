@@ -865,6 +865,7 @@ def run_enrichment(
     force: bool = False,
 ) -> Path:
     """Profile all tables and enrich via LLM once; persist to enriched_metadata.json."""
+    _load_dotenv()
     if output_path.exists() and not force:
         print(f"Enriched metadata already exists at {output_path}")
         print("  Skipping LLM enrichment. Use --force to re-run.")
@@ -902,22 +903,53 @@ def run_enrichment(
 
     all_enriched: list[dict[str, Any]] = []
 
+    # for table_name, columns in by_table.items():
+    #     print(f"  Enriching {table_name} ({len(columns)} columns)...")
+    #     enriched = enrich_table(
+    #         provider=provider,
+    #         table_name=table_name,
+    #         table_description=table_descriptions[table_name],
+    #         columns=columns,
+    #         core_to_abbrevs=core_to_abbrevs,
+    #         model=model,
+    #         hf_local=hf_local,
+    #     )
+    #     label = f"{provider}:{model}"
+    #     for row in enriched:
+    #         row["enriched_by"] = label
+    #         row["semantic_text"] = build_semantic_text(row)
+    #     all_enriched.extend(enriched)
+    
+    ### added by claude because enriched_metadata.json was not created
+    checkpoint_path = output_path.parent / "enriched_checkpoint.json"
+
+    # resume from checkpoint if exists
+    completed: dict[str, list] = {}
+    if checkpoint_path.exists():
+        with open(checkpoint_path, encoding="utf-8") as f:
+            completed = json.load(f)
+        print(f"  Resuming from checkpoint: {list(completed.keys())} already done")
+
     for table_name, columns in by_table.items():
+        if table_name in completed:
+            print(f"  Skipping {table_name} (already in checkpoint)")
+            all_enriched.extend(completed[table_name])
+            continue
+
         print(f"  Enriching {table_name} ({len(columns)} columns)...")
-        enriched = enrich_table(
-            provider=provider,
-            table_name=table_name,
-            table_description=table_descriptions[table_name],
-            columns=columns,
-            core_to_abbrevs=core_to_abbrevs,
-            model=model,
-            hf_local=hf_local,
-        )
+        enriched = enrich_table(...)
         label = f"{provider}:{model}"
         for row in enriched:
             row["enriched_by"] = label
             row["semantic_text"] = build_semantic_text(row)
         all_enriched.extend(enriched)
+
+        # save checkpoint after each table
+        completed[table_name] = enriched
+        with open(checkpoint_path, "w", encoding="utf-8") as f:
+            json.dump(completed, f, indent=2)
+        print(f"  Checkpoint saved for {table_name}")
+
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     payload = {
