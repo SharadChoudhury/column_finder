@@ -1,0 +1,11 @@
+cst_k,cst_id,cst_typ_cd,cst_nm_ln1,cst_dob_dt,cst_gndr_cd,cst_seg_cd,cst_res_cntry,cst_tax_rsk_ind,cst_kyc_st_cd,cst_vip_ind,cst_brnch_cd,cst_mbl_ph,cst_eml_id,cst_onb_dt,src_sys_cd,rec_eff_ts,rec_exp_ts,curr_rec_ind,hash_val
+1,CUST1001,RET,Rahul Sharma,1988-04-12,M,STD,IN,N,CMP,N,BR101,9876543210,rahul@gmail.com,2018-05-01,CRM,2024-01-01,9999-12-31,Y,h1x9a
+2,CUST1002,PRM,Priya Iyer,1990-11-20,F,GLD,IN,N,CMP,Y,BR102,9876543211,priya@gmail.com,2019-06-10,CBS,2023-07-01,9999-12-31,Y,h2x9b
+3,CUST1003,BUS,Amit Verma,1975-02-14,M,PLT,AU,Y,PND,N,BR103,9876543212,amit@gmail.com,2015-09-22,CRM,2022-01-01,2024-01-01,N,h3x9c
+4,CUST1003,BUS,Amit Verma,1975-02-14,M,GLD,AU,Y,CMP,N,BR103,9876543212,amit@gmail.com,2015-09-22,CRM,2024-01-02,9999-12-31,Y,h3x9d
+5,CUST1004,RET,Neha Kapoor,1995-08-30,F,STD,IN,N,CMP,N,BR104,9876543213,neha@gmail.com,2021-03-11,CBS,2024-01-01,9999-12-31,Y,h4x9e
+6,CUST1005,RET,Arjun Nair,1982-01-19,M,GLD,US,N,CMP,N,BR105,9876543214,arjun@gmail.com,2016-07-19,CBS,2023-02-01,9999-12-31,Y,h5x9f
+7,CUST1006,PRM,Sneha Rao,1993-06-15,F,PLT,IN,N,CMP,Y,BR106,9876543215,sneha@gmail.com,2020-12-01,CRM,2024-01-01,9999-12-31,Y,h6x9g
+8,CUST1007,BUS,Vikram Jain,1978-09-09,M,GLD,AU,Y,PND,N,BR107,9876543216,vikram@gmail.com,2014-11-17,CBS,2022-04-01,9999-12-31,Y,h7x9h
+9,CUST1008,RET,Meera Das,1997-10-25,F,STD,IN,N,CMP,N,BR108,9876543217,meera@gmail.com,2022-05-10,CRM,2024-01-01,9999-12-31,Y,h8x9i
+10,CUST1009,RET,Rohan Gupta,1986-12-18,M,GLD,US,N,CMP,N,BR109,9876543218,rohan@gmail.com,2017-08-14,CBS,2023-05-01,9999-12-31,Y,h9x9j

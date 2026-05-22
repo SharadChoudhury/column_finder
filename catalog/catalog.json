@@ -1,0 +1,3176 @@
+{
+  "version": 1,
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "hybrid_weights": {
+    "embedding": 0.45,
+    "bm25": 0.3,
+    "fuzzy": 0.15,
+    "glossary": 0.1
+  },
+  "glossary": {
+    "amt": "amount",
+    "acc": "account",
+    "acct": "account",
+    "aprv": "approved",
+    "atm": "automated teller machine",
+    "auth": "authorization",
+    "bal": "balance",
+    "benf": "beneficiary",
+    "brnch": "branch",
+    "card": "payment card",
+    "cc": "credit card",
+    "cd": "code",
+    "chnl": "channel",
+    "chk": "checking",
+    "cif": "customer information file",
+    "cls": "closed",
+    "curr": "currency",
+    "cst": "customer",
+    "cstmr": "customer",
+    "ctry": "country",
+    "cuac": "customer account",
+    "dda": "demand deposit account",
+    "dep": "deposit",
+    "desc": "description",
+    "dr": "debit",
+    "cr": "credit",
+    "dt": "date",
+    "eff": "effective",
+    "eml": "email",
+    "exp": "expiry",
+    "fee": "fee",
+    "flg": "flag",
+    "fl": "flag",
+    "frd": "fraud",
+    "geo": "geographic",
+    "gndr": "gender",
+    "hldr": "holder",
+    "hml": "home loan",
+    "ind": "indicator",
+    "int": "interest",
+    "kyc": "know your customer",
+    "lmt": "limit",
+    "ln": "line",
+    "mbl": "mobile",
+    "mcc": "merchant category",
+    "mcc_cd": "merchant category code",
+    "mrch": "merchant",
+    "nm": "name",
+    "nbr": "number",
+    "od": "overdraft",
+    "onb": "onboarding",
+    "opn": "open",
+    "pct": "percent",
+    "ph": "phone",
+    "pos": "point of sale",
+    "prd": "product",
+    "pty": "party",
+    "pst": "posting",
+    "pwr": "power",
+    "rec": "record",
+    "rel": "relationship",
+    "res": "residence",
+    "rev": "reversal",
+    "rsk": "risk",
+    "rt": "rate",
+    "rvsl": "reversal",
+    "rwrd": "reward",
+    "sav": "savings",
+    "seg": "segment",
+    "sig": "signature",
+    "src": "source",
+    "stmt": "statement",
+    "st": "status",
+    "sys": "system",
+    "tax": "tax",
+    "txn": "transaction",
+    "trf": "transfer",
+    "typ": "type",
+    "val": "value",
+    "vip": "very important person",
+    "wdl": "withdrawal"
+  },
+  "records": [
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_k",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "expanded_name": "account k",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "account k",
+        "acc k",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "acc",
+        "k",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: acc_k\nExpanded Name: account k\nBusiness Meaning: Numeric amount or quantity\nSynonyms: account k acc k amount value number\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 1 2 3 4 5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.0,
+      "sample_values": [
+        "ACC2001",
+        "ACC2002",
+        "ACC2003",
+        "ACC2004",
+        "ACC2005"
+      ],
+      "expanded_name": "account id",
+      "business_meaning": "Banking data element: account id",
+      "synonyms": [
+        "account id",
+        "acc id"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "acc",
+        "id"
+      ],
+      "semantic_text": "Column Name: acc_id\nExpanded Name: account id\nBusiness Meaning: Banking data element: account id\nSynonyms: account id acc id\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: ACC2001 ACC2002 ACC2003 ACC2004 ACC2005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "cst_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 8.0,
+      "sample_values": [
+        "CUST1001",
+        "CUST1002",
+        "CUST1003",
+        "CUST1004",
+        "CUST1005"
+      ],
+      "expanded_name": "customer id",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer id",
+        "cst id"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "cst",
+        "id"
+      ],
+      "semantic_text": "Column Name: cst_id\nExpanded Name: customer id\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer id cst id\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: CUST1001 CUST1002 CUST1003 CUST1004 CUST1005\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "prd_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "SAV",
+        "CHK",
+        "HML"
+      ],
+      "expanded_name": "product code",
+      "business_meaning": "Banking data element: product code",
+      "synonyms": [
+        "product code",
+        "prd cd"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "prd",
+        "cd"
+      ],
+      "semantic_text": "Column Name: prd_cd\nExpanded Name: product code\nBusiness Meaning: Banking data element: product code\nSynonyms: product code prd cd\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: SAV CHK HML\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_st_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "ACT",
+        "DOR",
+        "CLS"
+      ],
+      "expanded_name": "account status code",
+      "business_meaning": "Banking data element: account status code",
+      "synonyms": [
+        "account status code",
+        "acc st cd"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "acc",
+        "st",
+        "cd"
+      ],
+      "semantic_text": "Column Name: acc_st_cd\nExpanded Name: account status code\nBusiness Meaning: Banking data element: account status code\nSynonyms: account status code acc st cd\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: ACT DOR CLS\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_opn_dt",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2018-05-10",
+        "2019-06-15",
+        "2015-09-30",
+        "2021-03-15",
+        "2016-07-20"
+      ],
+      "expanded_name": "account open date",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "account open date",
+        "acc opn dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "acc",
+        "opn",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: acc_opn_dt\nExpanded Name: account open date\nBusiness Meaning: Calendar date or timestamp\nSynonyms: account open date acc opn dt date timestamp\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 2018-05-10 2019-06-15 2015-09-30 2021-03-15 2016-07-20\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_cls_dt",
+      "data_type": "object",
+      "distinct_count": 1,
+      "null_count": 9,
+      "null_pct": 90.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2023-09-01"
+      ],
+      "expanded_name": "account closed date",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "account closed date",
+        "acc cls dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "acc",
+        "cls",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: acc_cls_dt\nExpanded Name: account closed date\nBusiness Meaning: Calendar date or timestamp\nSynonyms: account closed date acc cls dt date timestamp\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 2023-09-01\nDistinct Count: 1\nNull Percent: 90.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "od_lmt_amt",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "10000",
+        "5000",
+        "100000",
+        "15000",
+        "25000"
+      ],
+      "expanded_name": "overdraft limit amount",
+      "business_meaning": "Represents a limit threshold (credit, overdraft, or spending cap). Numeric amount or quantity",
+      "synonyms": [
+        "overdraft limit amount",
+        "od lmt amt",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "od",
+        "lmt",
+        "amt",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: od_lmt_amt\nExpanded Name: overdraft limit amount\nBusiness Meaning: Represents a limit threshold (credit, overdraft, or spending cap). Numeric amount or quantity\nSynonyms: overdraft limit amount od lmt amt amount value number\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 10000 5000 100000 15000 25000\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "int_rt_pct",
+      "data_type": "float64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "3.5",
+        "1.5",
+        "7.2",
+        "2.5",
+        "1.2"
+      ],
+      "expanded_name": "interest rate percent",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "interest rate percent",
+        "int rt pct",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "int",
+        "rt",
+        "pct",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: int_rt_pct\nExpanded Name: interest rate percent\nBusiness Meaning: Numeric amount or quantity\nSynonyms: interest rate percent int rt pct amount value number\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 3.5 1.5 7.2 2.5 1.2\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "bal_amt",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "25000",
+        "80000",
+        "4500000",
+        "1200",
+        "90000"
+      ],
+      "expanded_name": "balance amount",
+      "business_meaning": "Account or transaction balance amount. Numeric amount or quantity",
+      "synonyms": [
+        "balance amount",
+        "bal amt",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "bal",
+        "amt",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: bal_amt\nExpanded Name: balance amount\nBusiness Meaning: Account or transaction balance amount. Numeric amount or quantity\nSynonyms: balance amount bal amt amount value number\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 25000 80000 4500000 1200 90000\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "curr_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "INR",
+        "AUD",
+        "USD"
+      ],
+      "expanded_name": "currency code",
+      "business_meaning": "ISO currency code",
+      "synonyms": [
+        "currency code",
+        "curr cd",
+        "currency",
+        "money denomination"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "curr",
+        "cd",
+        "currency"
+      ],
+      "semantic_text": "Column Name: curr_cd\nExpanded Name: currency code\nBusiness Meaning: ISO currency code\nSynonyms: currency code curr cd currency money denomination\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: INR AUD USD\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "brnch_cd",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 5.0,
+      "sample_values": [
+        "BR101",
+        "BR102",
+        "BR103",
+        "BR104",
+        "BR105"
+      ],
+      "expanded_name": "branch code",
+      "business_meaning": "Banking data element: branch code",
+      "synonyms": [
+        "branch code",
+        "brnch cd"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "brnch",
+        "cd"
+      ],
+      "semantic_text": "Column Name: brnch_cd\nExpanded Name: branch code\nBusiness Meaning: Banking data element: branch code\nSynonyms: branch code brnch cd\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: BR101 BR102 BR103 BR104 BR105\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "acc_typ_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "IND",
+        "JNT"
+      ],
+      "expanded_name": "account type code",
+      "business_meaning": "Banking data element: account type code",
+      "synonyms": [
+        "account type code",
+        "acc typ cd"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "acc",
+        "typ",
+        "cd"
+      ],
+      "semantic_text": "Column Name: acc_typ_cd\nExpanded Name: account type code\nBusiness Meaning: Banking data element: account type code\nSynonyms: account type code acc typ cd\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: IND JNT\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "fee_plan_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "FP1",
+        "FP2"
+      ],
+      "expanded_name": "fee plan code",
+      "business_meaning": "Banking data element: fee plan code",
+      "synonyms": [
+        "fee plan code",
+        "fee plan cd"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "fee",
+        "plan",
+        "cd"
+      ],
+      "semantic_text": "Column Name: fee_plan_cd\nExpanded Name: fee plan code\nBusiness Meaning: Banking data element: fee plan code\nSynonyms: fee plan code fee plan cd\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: FP1 FP2\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "stmt_freq_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "M",
+        "Q"
+      ],
+      "expanded_name": "statement freq code",
+      "business_meaning": "Banking data element: statement freq code",
+      "synonyms": [
+        "statement freq code",
+        "stmt freq cd"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "stmt",
+        "freq",
+        "cd"
+      ],
+      "semantic_text": "Column Name: stmt_freq_cd\nExpanded Name: statement freq code\nBusiness Meaning: Banking data element: statement freq code\nSynonyms: statement freq code stmt freq cd\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: M Q\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "tax_pkg_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "tax pkg indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "tax pkg indicator",
+        "tax pkg ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "tax",
+        "pkg",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: tax_pkg_ind\nExpanded Name: tax pkg indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: tax pkg indicator tax pkg ind flag indicator boolean\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CBS",
+        "LMS"
+      ],
+      "expanded_name": "source system code",
+      "business_meaning": "Banking data element: source system code",
+      "synonyms": [
+        "source system code",
+        "src sys cd"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "src",
+        "sys",
+        "cd"
+      ],
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: source system code\nBusiness Meaning: Banking data element: source system code\nSynonyms: source system code src sys cd\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: CBS LMS\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "rec_eff_ts",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2024-01-01",
+        "2023-01-01",
+        "2022-01-01"
+      ],
+      "expanded_name": "record effective ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "record effective ts",
+        "rec eff ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "rec",
+        "eff",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: rec_eff_ts\nExpanded Name: record effective ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: record effective ts rec eff ts date timestamp\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 2024-01-01 2023-01-01 2022-01-01\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "rec_exp_ts",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "9999-12-31",
+        "2023-09-01"
+      ],
+      "expanded_name": "record expiry ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "record expiry ts",
+        "rec exp ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "rec",
+        "exp",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: rec_exp_ts\nExpanded Name: record expiry ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: record expiry ts rec exp ts date timestamp\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: 9999-12-31 2023-09-01\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "accounts",
+      "table_description": "Bank account master with balances, limits, interest, and product details",
+      "column_name": "curr_rec_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "currency record indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "currency record indicator",
+        "curr rec ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "accounts",
+        "curr",
+        "rec",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: curr_rec_ind\nExpanded Name: currency record indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: currency record indicator curr rec ind flag indicator boolean\nTable Description: Bank account master with balances, limits, interest, and product details\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_k",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "expanded_name": "customer k",
+      "business_meaning": "Relates to customer identity or attributes. Numeric amount or quantity",
+      "synonyms": [
+        "customer k",
+        "cst k",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "k",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: cst_k\nExpanded Name: customer k\nBusiness Meaning: Relates to customer identity or attributes. Numeric amount or quantity\nSynonyms: customer k cst k amount value number\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 1 2 3 4 5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 8.0,
+      "sample_values": [
+        "CUST1001",
+        "CUST1002",
+        "CUST1003",
+        "CUST1004",
+        "CUST1005"
+      ],
+      "expanded_name": "customer id",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer id",
+        "cst id"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "id"
+      ],
+      "semantic_text": "Column Name: cst_id\nExpanded Name: customer id\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer id cst id\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: CUST1001 CUST1002 CUST1003 CUST1004 CUST1005\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_typ_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "RET",
+        "PRM",
+        "BUS"
+      ],
+      "expanded_name": "customer type code",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer type code",
+        "cst typ cd"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "typ",
+        "cd"
+      ],
+      "semantic_text": "Column Name: cst_typ_cd\nExpanded Name: customer type code\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer type code cst typ cd\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: RET PRM BUS\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_nm_ln1",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.3,
+      "sample_values": [
+        "Rahul Sharma",
+        "Priya Iyer",
+        "Amit Verma",
+        "Neha Kapoor",
+        "Arjun Nair"
+      ],
+      "expanded_name": "customer name ln1",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer name ln1",
+        "cst nm ln1"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "nm",
+        "ln1"
+      ],
+      "semantic_text": "Column Name: cst_nm_ln1\nExpanded Name: customer name ln1\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer name ln1 cst nm ln1\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: Rahul Sharma Priya Iyer Amit Verma Neha Kapoor Arjun Nair\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_dob_dt",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "1988-04-12",
+        "1990-11-20",
+        "1975-02-14",
+        "1995-08-30",
+        "1982-01-19"
+      ],
+      "expanded_name": "customer dob date",
+      "business_meaning": "Relates to customer identity or attributes. Calendar date or timestamp",
+      "synonyms": [
+        "customer dob date",
+        "cst dob dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "dob",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: cst_dob_dt\nExpanded Name: customer dob date\nBusiness Meaning: Relates to customer identity or attributes. Calendar date or timestamp\nSynonyms: customer dob date cst dob dt date timestamp\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 1988-04-12 1990-11-20 1975-02-14 1995-08-30 1982-01-19\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_gndr_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "M",
+        "F"
+      ],
+      "expanded_name": "customer gender code",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer gender code",
+        "cst gndr cd"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "gndr",
+        "cd"
+      ],
+      "semantic_text": "Column Name: cst_gndr_cd\nExpanded Name: customer gender code\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer gender code cst gndr cd\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: M F\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_seg_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "STD",
+        "GLD",
+        "PLT"
+      ],
+      "expanded_name": "customer segment code",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer segment code",
+        "cst seg cd"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "seg",
+        "cd"
+      ],
+      "semantic_text": "Column Name: cst_seg_cd\nExpanded Name: customer segment code\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer segment code cst seg cd\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: STD GLD PLT\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_res_cntry",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "IN",
+        "AU",
+        "US"
+      ],
+      "expanded_name": "customer residence cntry",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer residence cntry",
+        "cst res cntry"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "res",
+        "cntry"
+      ],
+      "semantic_text": "Column Name: cst_res_cntry\nExpanded Name: customer residence cntry\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer residence cntry cst res cntry\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: IN AU US\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_tax_rsk_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "customer tax risk indicator",
+      "business_meaning": "Relates to customer identity or attributes. Boolean yes/no flag",
+      "synonyms": [
+        "customer tax risk indicator",
+        "cst tax rsk ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "tax",
+        "rsk",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: cst_tax_rsk_ind\nExpanded Name: customer tax risk indicator\nBusiness Meaning: Relates to customer identity or attributes. Boolean yes/no flag\nSynonyms: customer tax risk indicator cst tax rsk ind flag indicator boolean\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_kyc_st_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CMP",
+        "PND"
+      ],
+      "expanded_name": "customer know your customer status code",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer know your customer status code",
+        "cst kyc st cd"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "kyc",
+        "st",
+        "cd"
+      ],
+      "semantic_text": "Column Name: cst_kyc_st_cd\nExpanded Name: customer know your customer status code\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer know your customer status code cst kyc st cd\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: CMP PND\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_vip_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "customer very important person indicator",
+      "business_meaning": "Relates to customer identity or attributes. Boolean yes/no flag",
+      "synonyms": [
+        "customer very important person indicator",
+        "cst vip ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "vip",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: cst_vip_ind\nExpanded Name: customer very important person indicator\nBusiness Meaning: Relates to customer identity or attributes. Boolean yes/no flag\nSynonyms: customer very important person indicator cst vip ind flag indicator boolean\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_brnch_cd",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 5.0,
+      "sample_values": [
+        "BR101",
+        "BR102",
+        "BR103",
+        "BR104",
+        "BR105"
+      ],
+      "expanded_name": "customer branch code",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer branch code",
+        "cst brnch cd"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "brnch",
+        "cd"
+      ],
+      "semantic_text": "Column Name: cst_brnch_cd\nExpanded Name: customer branch code\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer branch code cst brnch cd\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: BR101 BR102 BR103 BR104 BR105\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_mbl_ph",
+      "data_type": "int64",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "9876543210",
+        "9876543211",
+        "9876543212",
+        "9876543213",
+        "9876543214"
+      ],
+      "expanded_name": "customer mobile phone",
+      "business_meaning": "Relates to customer identity or attributes. Numeric amount or quantity",
+      "synonyms": [
+        "customer mobile phone",
+        "cst mbl ph",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "mbl",
+        "ph",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: cst_mbl_ph\nExpanded Name: customer mobile phone\nBusiness Meaning: Relates to customer identity or attributes. Numeric amount or quantity\nSynonyms: customer mobile phone cst mbl ph amount value number\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 9876543210 9876543211 9876543212 9876543213 9876543214\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_eml_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 14.8,
+      "sample_values": [
+        "rahul@gmail.com",
+        "priya@gmail.com",
+        "amit@gmail.com",
+        "neha@gmail.com",
+        "arjun@gmail.com"
+      ],
+      "expanded_name": "customer email id",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer email id",
+        "cst eml id"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "eml",
+        "id"
+      ],
+      "semantic_text": "Column Name: cst_eml_id\nExpanded Name: customer email id\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer email id cst eml id\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: rahul@gmail.com priya@gmail.com amit@gmail.com neha@gmail.com arjun@gmail.com\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "cst_onb_dt",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2018-05-01",
+        "2019-06-10",
+        "2015-09-22",
+        "2021-03-11",
+        "2016-07-19"
+      ],
+      "expanded_name": "customer onboarding date",
+      "business_meaning": "Relates to customer identity or attributes. Calendar date or timestamp",
+      "synonyms": [
+        "customer onboarding date",
+        "cst onb dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "customers",
+        "cst",
+        "onb",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: cst_onb_dt\nExpanded Name: customer onboarding date\nBusiness Meaning: Relates to customer identity or attributes. Calendar date or timestamp\nSynonyms: customer onboarding date cst onb dt date timestamp\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 2018-05-01 2019-06-10 2015-09-22 2021-03-11 2016-07-19\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CRM",
+        "CBS"
+      ],
+      "expanded_name": "source system code",
+      "business_meaning": "Banking data element: source system code",
+      "synonyms": [
+        "source system code",
+        "src sys cd"
+      ],
+      "semantic_tags": [
+        "customers",
+        "src",
+        "sys",
+        "cd"
+      ],
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: source system code\nBusiness Meaning: Banking data element: source system code\nSynonyms: source system code src sys cd\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: CRM CBS\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "rec_eff_ts",
+      "data_type": "object",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2024-01-01",
+        "2023-07-01",
+        "2022-01-01",
+        "2024-01-02",
+        "2023-02-01"
+      ],
+      "expanded_name": "record effective ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "record effective ts",
+        "rec eff ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "customers",
+        "rec",
+        "eff",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: rec_eff_ts\nExpanded Name: record effective ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: record effective ts rec eff ts date timestamp\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 2024-01-01 2023-07-01 2022-01-01 2024-01-02 2023-02-01\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "rec_exp_ts",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "9999-12-31",
+        "2024-01-01"
+      ],
+      "expanded_name": "record expiry ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "record expiry ts",
+        "rec exp ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "customers",
+        "rec",
+        "exp",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: rec_exp_ts\nExpanded Name: record expiry ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: record expiry ts rec exp ts date timestamp\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: 9999-12-31 2024-01-01\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "curr_rec_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "currency record indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "currency record indicator",
+        "curr rec ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "customers",
+        "curr",
+        "rec",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: curr_rec_ind\nExpanded Name: currency record indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: currency record indicator curr rec ind flag indicator boolean\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "customers",
+      "table_description": "Customer demographic, KYC, contact, and segmentation attributes",
+      "column_name": "hash_val",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 5.0,
+      "sample_values": [
+        "h1x9a",
+        "h2x9b",
+        "h3x9c",
+        "h3x9d",
+        "h4x9e"
+      ],
+      "expanded_name": "hash value",
+      "business_meaning": "Banking data element: hash value",
+      "synonyms": [
+        "hash value",
+        "hash val"
+      ],
+      "semantic_tags": [
+        "customers",
+        "hash",
+        "val"
+      ],
+      "semantic_text": "Column Name: hash_val\nExpanded Name: hash value\nBusiness Meaning: Banking data element: hash value\nSynonyms: hash value hash val\nTable Description: Customer demographic, KYC, contact, and segmentation attributes\nSample Values: h1x9a h2x9b h3x9c h3x9d h4x9e\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_k",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "expanded_name": "relationship k",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "relationship k",
+        "rel k",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "rel",
+        "k",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: rel_k\nExpanded Name: relationship k\nBusiness Meaning: Numeric amount or quantity\nSynonyms: relationship k rel k amount value number\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 1 2 3 4 5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "cst_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 8.0,
+      "sample_values": [
+        "CUST1001",
+        "CUST1002",
+        "CUST1003",
+        "CUST1004",
+        "CUST1005"
+      ],
+      "expanded_name": "customer id",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer id",
+        "cst id"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "cst",
+        "id"
+      ],
+      "semantic_text": "Column Name: cst_id\nExpanded Name: customer id\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer id cst id\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: CUST1001 CUST1002 CUST1003 CUST1004 CUST1005\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "acc_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.0,
+      "sample_values": [
+        "ACC2001",
+        "ACC2002",
+        "ACC2003",
+        "ACC2004",
+        "ACC2005"
+      ],
+      "expanded_name": "account id",
+      "business_meaning": "Banking data element: account id",
+      "synonyms": [
+        "account id",
+        "acc id"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "acc",
+        "id"
+      ],
+      "semantic_text": "Column Name: acc_id\nExpanded Name: account id\nBusiness Meaning: Banking data element: account id\nSynonyms: account id acc id\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: ACC2001 ACC2002 ACC2003 ACC2004 ACC2005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_typ_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.7,
+      "sample_values": [
+        "OWN",
+        "AUTH",
+        "JOINT"
+      ],
+      "expanded_name": "relationship type code",
+      "business_meaning": "Banking data element: relationship type code",
+      "synonyms": [
+        "relationship type code",
+        "rel typ cd"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "rel",
+        "typ",
+        "cd"
+      ],
+      "semantic_text": "Column Name: rel_typ_cd\nExpanded Name: relationship type code\nBusiness Meaning: Banking data element: relationship type code\nSynonyms: relationship type code rel typ cd\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: OWN AUTH JOINT\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "own_pct",
+      "data_type": "int64",
+      "distinct_count": 4,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "100",
+        "75",
+        "0",
+        "50"
+      ],
+      "expanded_name": "own percent",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "own percent",
+        "own pct",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "own",
+        "pct",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: own_pct\nExpanded Name: own percent\nBusiness Meaning: Numeric amount or quantity\nSynonyms: own percent own pct amount value number\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 100 75 0 50\nDistinct Count: 4\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "auth_lvl_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "L1",
+        "L2",
+        "L3"
+      ],
+      "expanded_name": "authorization lvl code",
+      "business_meaning": "Banking data element: authorization lvl code",
+      "synonyms": [
+        "authorization lvl code",
+        "auth lvl cd"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "auth",
+        "lvl",
+        "cd"
+      ],
+      "semantic_text": "Column Name: auth_lvl_cd\nExpanded Name: authorization lvl code\nBusiness Meaning: Banking data element: authorization lvl code\nSynonyms: authorization lvl code auth lvl cd\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: L1 L2 L3\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "pwr_attny_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "power attny indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "power attny indicator",
+        "pwr attny ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "pwr",
+        "attny",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: pwr_attny_ind\nExpanded Name: power attny indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: power attny indicator pwr attny ind flag indicator boolean\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_st_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "ACT",
+        "INA"
+      ],
+      "expanded_name": "relationship status code",
+      "business_meaning": "Banking data element: relationship status code",
+      "synonyms": [
+        "relationship status code",
+        "rel st cd"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "rel",
+        "st",
+        "cd"
+      ],
+      "semantic_text": "Column Name: rel_st_cd\nExpanded Name: relationship status code\nBusiness Meaning: Banking data element: relationship status code\nSynonyms: relationship status code rel st cd\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: ACT INA\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_strt_dt",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2018-05-10",
+        "2019-06-15",
+        "2015-09-30",
+        "2021-03-15",
+        "2016-07-20"
+      ],
+      "expanded_name": "relationship strt date",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "relationship strt date",
+        "rel strt dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "rel",
+        "strt",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: rel_strt_dt\nExpanded Name: relationship strt date\nBusiness Meaning: Calendar date or timestamp\nSynonyms: relationship strt date rel strt dt date timestamp\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 2018-05-10 2019-06-15 2015-09-30 2021-03-15 2016-07-20\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_end_dt",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 8,
+      "null_pct": 80.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2024-01-01",
+        "2023-09-01"
+      ],
+      "expanded_name": "relationship end date",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "relationship end date",
+        "rel end dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "rel",
+        "end",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: rel_end_dt\nExpanded Name: relationship end date\nBusiness Meaning: Calendar date or timestamp\nSynonyms: relationship end date rel end dt date timestamp\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 2024-01-01 2023-09-01\nDistinct Count: 2\nNull Percent: 80.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "tax_resp_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "tax resp indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "tax resp indicator",
+        "tax resp ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "tax",
+        "resp",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: tax_resp_ind\nExpanded Name: tax resp indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: tax resp indicator tax resp ind flag indicator boolean\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "benf_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "beneficiary indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "beneficiary indicator",
+        "benf ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "benf",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: benf_ind\nExpanded Name: beneficiary indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: beneficiary indicator benf ind flag indicator boolean\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "sig_auth_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "signature authorization indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "signature authorization indicator",
+        "sig auth ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "sig",
+        "auth",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: sig_auth_ind\nExpanded Name: signature authorization indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: signature authorization indicator sig auth ind flag indicator boolean\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "joint_acc_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "joint account indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "joint account indicator",
+        "joint acc ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "joint",
+        "acc",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: joint_acc_ind\nExpanded Name: joint account indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: joint account indicator joint acc ind flag indicator boolean\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CRM",
+        "CBS"
+      ],
+      "expanded_name": "source system code",
+      "business_meaning": "Banking data element: source system code",
+      "synonyms": [
+        "source system code",
+        "src sys cd"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "src",
+        "sys",
+        "cd"
+      ],
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: source system code\nBusiness Meaning: Banking data element: source system code\nSynonyms: source system code src sys cd\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: CRM CBS\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rel_src_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 4.0,
+      "sample_values": [
+        "SYS1",
+        "SYS2"
+      ],
+      "expanded_name": "relationship source code",
+      "business_meaning": "Banking data element: relationship source code",
+      "synonyms": [
+        "relationship source code",
+        "rel src cd"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "rel",
+        "src",
+        "cd"
+      ],
+      "semantic_text": "Column Name: rel_src_cd\nExpanded Name: relationship source code\nBusiness Meaning: Banking data element: relationship source code\nSynonyms: relationship source code rel src cd\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: SYS1 SYS2\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rec_eff_ts",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2024-01-01",
+        "2023-01-01",
+        "2022-01-01"
+      ],
+      "expanded_name": "record effective ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "record effective ts",
+        "rec eff ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "rec",
+        "eff",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: rec_eff_ts\nExpanded Name: record effective ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: record effective ts rec eff ts date timestamp\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 2024-01-01 2023-01-01 2022-01-01\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "rec_exp_ts",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "9999-12-31",
+        "2024-01-01",
+        "2023-09-01"
+      ],
+      "expanded_name": "record expiry ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "record expiry ts",
+        "rec exp ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "rec",
+        "exp",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: rec_exp_ts\nExpanded Name: record expiry ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: record expiry ts rec exp ts date timestamp\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: 9999-12-31 2024-01-01 2023-09-01\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "curr_rec_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "Y",
+        "N"
+      ],
+      "expanded_name": "currency record indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "currency record indicator",
+        "curr rec ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "curr",
+        "rec",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: curr_rec_ind\nExpanded Name: currency record indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: currency record indicator curr rec ind flag indicator boolean\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: Y N\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cuac",
+      "table_description": "Customer-to-account relationship, ownership, and authorization linkage",
+      "column_name": "hash_val",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.0,
+      "sample_values": [
+        "hrel001",
+        "hrel002",
+        "hrel003",
+        "hrel004",
+        "hrel005"
+      ],
+      "expanded_name": "hash value",
+      "business_meaning": "Banking data element: hash value",
+      "synonyms": [
+        "hash value",
+        "hash val"
+      ],
+      "semantic_tags": [
+        "cuac",
+        "hash",
+        "val"
+      ],
+      "semantic_text": "Column Name: hash_val\nExpanded Name: hash value\nBusiness Meaning: Banking data element: hash value\nSynonyms: hash value hash val\nTable Description: Customer-to-account relationship, ownership, and authorization linkage\nSample Values: hrel001 hrel002 hrel003 hrel004 hrel005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "cc_txn_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 6.1,
+      "sample_values": [
+        "CCTXN1",
+        "CCTXN2",
+        "CCTXN3",
+        "CCTXN4",
+        "CCTXN5"
+      ],
+      "expanded_name": "credit card transaction id",
+      "business_meaning": "Banking data element: credit card transaction id",
+      "synonyms": [
+        "credit card transaction id",
+        "cc txn id"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "cc",
+        "txn",
+        "id"
+      ],
+      "semantic_text": "Column Name: cc_txn_id\nExpanded Name: credit card transaction id\nBusiness Meaning: Banking data element: credit card transaction id\nSynonyms: credit card transaction id cc txn id\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CCTXN1 CCTXN2 CCTXN3 CCTXN4 CCTXN5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "cc_acc_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 9.0,
+      "sample_values": [
+        "CCACC3001",
+        "CCACC3002",
+        "CCACC3003",
+        "CCACC3004",
+        "CCACC3005"
+      ],
+      "expanded_name": "credit card account id",
+      "business_meaning": "Banking data element: credit card account id",
+      "synonyms": [
+        "credit card account id",
+        "cc acc id"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "cc",
+        "acc",
+        "id"
+      ],
+      "semantic_text": "Column Name: cc_acc_id\nExpanded Name: credit card account id\nBusiness Meaning: Banking data element: credit card account id\nSynonyms: credit card account id cc acc id\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CCACC3001 CCACC3002 CCACC3003 CCACC3004 CCACC3005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "cst_id",
+      "data_type": "object",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 8.0,
+      "sample_values": [
+        "CUST1001",
+        "CUST1002",
+        "CUST1003",
+        "CUST1004",
+        "CUST1005"
+      ],
+      "expanded_name": "customer id",
+      "business_meaning": "Relates to customer identity or attributes",
+      "synonyms": [
+        "customer id",
+        "cst id"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "cst",
+        "id"
+      ],
+      "semantic_text": "Column Name: cst_id\nExpanded Name: customer id\nBusiness Meaning: Relates to customer identity or attributes\nSynonyms: customer id cst id\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CUST1001 CUST1002 CUST1003 CUST1004 CUST1005\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "card_nbr",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "4532123412341001",
+        "4532123412341002",
+        "4532123412341003",
+        "4532123412341004",
+        "4532123412341005"
+      ],
+      "expanded_name": "payment card number",
+      "business_meaning": "Numeric amount or quantity. Primary account number (card number)",
+      "synonyms": [
+        "payment card number",
+        "card nbr",
+        "amount",
+        "value",
+        "number",
+        "card number",
+        "pan"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "card",
+        "nbr",
+        "numeric",
+        "pii"
+      ],
+      "semantic_text": "Column Name: card_nbr\nExpanded Name: payment card number\nBusiness Meaning: Numeric amount or quantity. Primary account number (card number)\nSynonyms: payment card number card nbr amount value number card number pan\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 4532123412341001 4532123412341002 4532123412341003 4532123412341004 4532123412341005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "card_hldr_flg",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "P",
+        "S"
+      ],
+      "expanded_name": "payment card holder flag",
+      "business_meaning": "Banking data element: payment card holder flag",
+      "synonyms": [
+        "payment card holder flag",
+        "card hldr flg"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "card",
+        "hldr",
+        "flg"
+      ],
+      "semantic_text": "Column Name: card_hldr_flg\nExpanded Name: payment card holder flag\nBusiness Meaning: Banking data element: payment card holder flag\nSynonyms: payment card holder flag card hldr flg\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: P S\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "mrch_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 5.0,
+      "sample_values": [
+        "MR101",
+        "MR102",
+        "MR103",
+        "MR104",
+        "MR105"
+      ],
+      "expanded_name": "merchant id",
+      "business_meaning": "Banking data element: merchant id",
+      "synonyms": [
+        "merchant id",
+        "mrch id"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "mrch",
+        "id"
+      ],
+      "semantic_text": "Column Name: mrch_id\nExpanded Name: merchant id\nBusiness Meaning: Banking data element: merchant id\nSynonyms: merchant id mrch id\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: MR101 MR102 MR103 MR104 MR105\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "txn_amt",
+      "data_type": "float64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "1250.55",
+        "980.2",
+        "2200.0",
+        "150.75",
+        "7500.99"
+      ],
+      "expanded_name": "transaction amount",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "transaction amount",
+        "txn amt",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "txn",
+        "amt",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: txn_amt\nExpanded Name: transaction amount\nBusiness Meaning: Numeric amount or quantity\nSynonyms: transaction amount txn amt amount value number\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 1250.55 980.2 2200.0 150.75 7500.99\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "txn_ccy",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "INR",
+        "USD",
+        "AUD"
+      ],
+      "expanded_name": "transaction ccy",
+      "business_meaning": "ISO currency code",
+      "synonyms": [
+        "transaction ccy",
+        "txn ccy",
+        "currency",
+        "money denomination"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "txn",
+        "ccy",
+        "currency"
+      ],
+      "semantic_text": "Column Name: txn_ccy\nExpanded Name: transaction ccy\nBusiness Meaning: ISO currency code\nSynonyms: transaction ccy txn ccy currency money denomination\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: INR USD AUD\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "txn_ts",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 19.0,
+      "sample_values": [
+        "2025-01-10 10:15:00",
+        "2025-01-12 14:10:00",
+        "2025-01-13 09:20:00",
+        "2025-01-14 18:45:00",
+        "2025-01-15 11:30:00"
+      ],
+      "expanded_name": "transaction ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "transaction ts",
+        "txn ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "txn",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: txn_ts\nExpanded Name: transaction ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: transaction ts txn ts date timestamp\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 2025-01-10 10:15:00 2025-01-12 14:10:00 2025-01-13 09:20:00 2025-01-14 18:45:00 2025-01-15 11:30:00\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "pst_dt",
+      "data_type": "object",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2025-01-11",
+        "2025-01-13",
+        "2025-01-15",
+        "2025-01-16",
+        "2025-01-18"
+      ],
+      "expanded_name": "posting date",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "posting date",
+        "pst dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "pst",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: pst_dt\nExpanded Name: posting date\nBusiness Meaning: Calendar date or timestamp\nSynonyms: posting date pst dt date timestamp\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 2025-01-11 2025-01-13 2025-01-15 2025-01-16 2025-01-18\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "auth_cd",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "456123",
+        "785412",
+        "658741",
+        "741258",
+        "963852"
+      ],
+      "expanded_name": "authorization code",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "authorization code",
+        "auth cd",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "auth",
+        "cd",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: auth_cd\nExpanded Name: authorization code\nBusiness Meaning: Numeric amount or quantity\nSynonyms: authorization code auth cd amount value number\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 456123 785412 658741 741258 963852\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "mcc_cd",
+      "data_type": "int64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "5411",
+        "5732",
+        "5999",
+        "4812",
+        "7011"
+      ],
+      "expanded_name": "merchant category code",
+      "business_meaning": "Merchant category classification for card payments. Four-digit merchant category code (MCC). Numeric amount or quantity",
+      "synonyms": [
+        "merchant category code",
+        "mcc cd",
+        "merchant type",
+        "merchant category",
+        "transaction category",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "mcc",
+        "cd",
+        "merchant",
+        "payments",
+        "card",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: mcc_cd\nExpanded Name: merchant category code\nBusiness Meaning: Merchant category classification for card payments. Four-digit merchant category code (MCC). Numeric amount or quantity\nSynonyms: merchant category code mcc cd merchant type merchant category transaction category amount value number\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 5411 5732 5999 4812 7011\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "txn_st_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "APP",
+        "DEC",
+        "PND"
+      ],
+      "expanded_name": "transaction status code",
+      "business_meaning": "Banking data element: transaction status code",
+      "synonyms": [
+        "transaction status code",
+        "txn st cd"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "txn",
+        "st",
+        "cd"
+      ],
+      "semantic_text": "Column Name: txn_st_cd\nExpanded Name: transaction status code\nBusiness Meaning: Banking data element: transaction status code\nSynonyms: transaction status code txn st cd\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: APP DEC PND\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "dr_cr_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "DR",
+        "CR"
+      ],
+      "expanded_name": "debit credit indicator",
+      "business_meaning": "Indicates debit versus credit direction. Debit or credit indicator for transactions",
+      "synonyms": [
+        "debit credit indicator",
+        "dr cr ind",
+        "debit credit",
+        "transaction direction"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "dr",
+        "cr",
+        "ind",
+        "debit",
+        "credit",
+        "transaction"
+      ],
+      "semantic_text": "Column Name: dr_cr_ind\nExpanded Name: debit credit indicator\nBusiness Meaning: Indicates debit versus credit direction. Debit or credit indicator for transactions\nSynonyms: debit credit indicator dr cr ind debit credit transaction direction\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: DR CR\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "geo_ctry_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "IN",
+        "US",
+        "AU"
+      ],
+      "expanded_name": "geographic country code",
+      "business_meaning": "Banking data element: geographic country code",
+      "synonyms": [
+        "geographic country code",
+        "geo ctry cd"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "geo",
+        "ctry",
+        "cd"
+      ],
+      "semantic_text": "Column Name: geo_ctry_cd\nExpanded Name: geographic country code\nBusiness Meaning: Banking data element: geographic country code\nSynonyms: geographic country code geo ctry cd\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: IN US AU\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "chnl_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "POS",
+        "WEB",
+        "ATM"
+      ],
+      "expanded_name": "channel code",
+      "business_meaning": "Banking data element: channel code",
+      "synonyms": [
+        "channel code",
+        "chnl cd"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "chnl",
+        "cd"
+      ],
+      "semantic_text": "Column Name: chnl_cd\nExpanded Name: channel code\nBusiness Meaning: Banking data element: channel code\nSynonyms: channel code chnl cd\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: POS WEB ATM\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "pos_ent_typ",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 4.0,
+      "sample_values": [
+        "CHIP",
+        "NFC",
+        "SWIPE"
+      ],
+      "expanded_name": "point of sale ent type",
+      "business_meaning": "Banking data element: point of sale ent type",
+      "synonyms": [
+        "point of sale ent type",
+        "pos ent typ"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "pos",
+        "ent",
+        "typ"
+      ],
+      "semantic_text": "Column Name: pos_ent_typ\nExpanded Name: point of sale ent type\nBusiness Meaning: Banking data element: point of sale ent type\nSynonyms: point of sale ent type pos ent typ\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CHIP NFC SWIPE\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "rev_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "reversal indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "reversal indicator",
+        "rev ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "rev",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: rev_ind\nExpanded Name: reversal indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: reversal indicator rev ind flag indicator boolean\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "frd_chk_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "fraud checking indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "fraud checking indicator",
+        "frd chk ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "frd",
+        "chk",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: frd_chk_ind\nExpanded Name: fraud checking indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: fraud checking indicator frd chk ind flag indicator boolean\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "rwrd_pts",
+      "data_type": "int64",
+      "distinct_count": 9,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "120",
+        "98",
+        "0",
+        "15",
+        "500"
+      ],
+      "expanded_name": "reward pts",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "reward pts",
+        "rwrd pts",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "rwrd",
+        "pts",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: rwrd_pts\nExpanded Name: reward pts\nBusiness Meaning: Numeric amount or quantity\nSynonyms: reward pts rwrd pts amount value number\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 120 98 0 15 500\nDistinct Count: 9\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "CCS",
+        "PAY"
+      ],
+      "expanded_name": "source system code",
+      "business_meaning": "Banking data element: source system code",
+      "synonyms": [
+        "source system code",
+        "src sys cd"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "src",
+        "sys",
+        "cd"
+      ],
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: source system code\nBusiness Meaning: Banking data element: source system code\nSynonyms: source system code src sys cd\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: CCS PAY\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "cc_txns",
+      "table_description": "Credit card transaction details including merchant and authorization data",
+      "column_name": "load_ts",
+      "data_type": "object",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 19.0,
+      "sample_values": [
+        "2025-01-11 01:00:00",
+        "2025-01-13 01:00:00",
+        "2025-01-15 01:00:00",
+        "2025-01-16 01:00:00",
+        "2025-01-18 01:00:00"
+      ],
+      "expanded_name": "load ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "load ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "cc_txns",
+        "load",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: load_ts\nExpanded Name: load ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: load ts date timestamp\nTable Description: Credit card transaction details including merchant and authorization data\nSample Values: 2025-01-11 01:00:00 2025-01-13 01:00:00 2025-01-15 01:00:00 2025-01-16 01:00:00 2025-01-18 01:00:00\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "dda_txn_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.1,
+      "sample_values": [
+        "DDATXN1",
+        "DDATXN2",
+        "DDATXN3",
+        "DDATXN4",
+        "DDATXN5"
+      ],
+      "expanded_name": "demand deposit account transaction id",
+      "business_meaning": "Banking data element: demand deposit account transaction id",
+      "synonyms": [
+        "demand deposit account transaction id",
+        "dda txn id"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "dda",
+        "txn",
+        "id"
+      ],
+      "semantic_text": "Column Name: dda_txn_id\nExpanded Name: demand deposit account transaction id\nBusiness Meaning: Banking data element: demand deposit account transaction id\nSynonyms: demand deposit account transaction id dda txn id\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: DDATXN1 DDATXN2 DDATXN3 DDATXN4 DDATXN5\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "dda_acc_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "DDAACC4001",
+        "DDAACC4002",
+        "DDAACC4003",
+        "DDAACC4004",
+        "DDAACC4005"
+      ],
+      "expanded_name": "demand deposit account account id",
+      "business_meaning": "Banking data element: demand deposit account account id",
+      "synonyms": [
+        "demand deposit account account id",
+        "dda acc id"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "dda",
+        "acc",
+        "id"
+      ],
+      "semantic_text": "Column Name: dda_acc_id\nExpanded Name: demand deposit account account id\nBusiness Meaning: Banking data element: demand deposit account account id\nSynonyms: demand deposit account account id dda acc id\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: DDAACC4001 DDAACC4002 DDAACC4003 DDAACC4004 DDAACC4005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "txn_amt",
+      "data_type": "float64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "2500.75",
+        "1200.0",
+        "5600.25",
+        "780.9",
+        "9500.0"
+      ],
+      "expanded_name": "transaction amount",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "transaction amount",
+        "txn amt",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "txn",
+        "amt",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: txn_amt\nExpanded Name: transaction amount\nBusiness Meaning: Numeric amount or quantity\nSynonyms: transaction amount txn amt amount value number\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 2500.75 1200.0 5600.25 780.9 9500.0\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "txn_dt",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2025-01-10",
+        "2025-01-11",
+        "2025-01-12",
+        "2025-01-13",
+        "2025-01-14"
+      ],
+      "expanded_name": "transaction date",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "transaction date",
+        "txn dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "txn",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: txn_dt\nExpanded Name: transaction date\nBusiness Meaning: Calendar date or timestamp\nSynonyms: transaction date txn dt date timestamp\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 2025-01-10 2025-01-11 2025-01-12 2025-01-13 2025-01-14\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "val_dt",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 10.0,
+      "sample_values": [
+        "2025-01-10",
+        "2025-01-11",
+        "2025-01-12",
+        "2025-01-13",
+        "2025-01-14"
+      ],
+      "expanded_name": "value date",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "value date",
+        "val dt",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "val",
+        "dt",
+        "date"
+      ],
+      "semantic_text": "Column Name: val_dt\nExpanded Name: value date\nBusiness Meaning: Calendar date or timestamp\nSynonyms: value date val dt date timestamp\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 2025-01-10 2025-01-11 2025-01-12 2025-01-13 2025-01-14\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "txn_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "DEP",
+        "WDL",
+        "TRF"
+      ],
+      "expanded_name": "transaction code",
+      "business_meaning": "Banking data element: transaction code",
+      "synonyms": [
+        "transaction code",
+        "txn cd"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "txn",
+        "cd"
+      ],
+      "semantic_text": "Column Name: txn_cd\nExpanded Name: transaction code\nBusiness Meaning: Banking data element: transaction code\nSynonyms: transaction code txn cd\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: DEP WDL TRF\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "txn_desc",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 14.9,
+      "sample_values": [
+        "Salary credit",
+        "Cash withdrawal",
+        "Online transfer",
+        "Cash deposit",
+        "Cheque withdrawal"
+      ],
+      "expanded_name": "transaction description",
+      "business_meaning": "Banking data element: transaction description",
+      "synonyms": [
+        "transaction description",
+        "txn desc"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "txn",
+        "desc"
+      ],
+      "semantic_text": "Column Name: txn_desc\nExpanded Name: transaction description\nBusiness Meaning: Banking data element: transaction description\nSynonyms: transaction description txn desc\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: Salary credit Cash withdrawal Online transfer Cash deposit Cheque withdrawal\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "dr_cr_flg",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.0,
+      "sample_values": [
+        "CR",
+        "DR"
+      ],
+      "expanded_name": "debit credit flag",
+      "business_meaning": "Indicates debit versus credit direction. Debit or credit indicator for transactions",
+      "synonyms": [
+        "debit credit flag",
+        "dr cr flg",
+        "debit credit",
+        "transaction direction"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "dr",
+        "cr",
+        "flg",
+        "debit",
+        "credit",
+        "transaction"
+      ],
+      "semantic_text": "Column Name: dr_cr_flg\nExpanded Name: debit credit flag\nBusiness Meaning: Indicates debit versus credit direction. Debit or credit indicator for transactions\nSynonyms: debit credit flag dr cr flg debit credit transaction direction\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: CR DR\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "bal_aftr_txn",
+      "data_type": "float64",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "45200.5",
+        "18200.0",
+        "90500.1",
+        "13200.45",
+        "210500.0"
+      ],
+      "expanded_name": "balance aftr transaction",
+      "business_meaning": "Account or transaction balance amount. Numeric amount or quantity",
+      "synonyms": [
+        "balance aftr transaction",
+        "bal aftr txn",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "bal",
+        "aftr",
+        "txn",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: bal_aftr_txn\nExpanded Name: balance aftr transaction\nBusiness Meaning: Account or transaction balance amount. Numeric amount or quantity\nSynonyms: balance aftr transaction bal aftr txn amount value number\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 45200.5 18200.0 90500.1 13200.45 210500.0\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "chnl_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 2.3,
+      "sample_values": [
+        "MB",
+        "ATM",
+        "IB"
+      ],
+      "expanded_name": "channel code",
+      "business_meaning": "Banking data element: channel code",
+      "synonyms": [
+        "channel code",
+        "chnl cd"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "chnl",
+        "cd"
+      ],
+      "semantic_text": "Column Name: chnl_cd\nExpanded Name: channel code\nBusiness Meaning: Banking data element: channel code\nSynonyms: channel code chnl cd\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: MB ATM IB\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "atm_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 6.0,
+      "sample_values": [
+        "ATM101",
+        "ATM102",
+        "ATM103",
+        "ATM104",
+        "ATM105"
+      ],
+      "expanded_name": "automated teller machine id",
+      "business_meaning": "Banking data element: automated teller machine id",
+      "synonyms": [
+        "automated teller machine id",
+        "atm id"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "atm",
+        "id"
+      ],
+      "semantic_text": "Column Name: atm_id\nExpanded Name: automated teller machine id\nBusiness Meaning: Banking data element: automated teller machine id\nSynonyms: automated teller machine id atm id\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: ATM101 ATM102 ATM103 ATM104 ATM105\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "geo_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "BLR",
+        "MUM",
+        "SYD"
+      ],
+      "expanded_name": "geographic code",
+      "business_meaning": "Banking data element: geographic code",
+      "synonyms": [
+        "geographic code",
+        "geo cd"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "geo",
+        "cd"
+      ],
+      "semantic_text": "Column Name: geo_cd\nExpanded Name: geographic code\nBusiness Meaning: Banking data element: geographic code\nSynonyms: geographic code geo cd\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: BLR MUM SYD\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "fee_amt",
+      "data_type": "int64",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "0",
+        "15",
+        "10",
+        "25",
+        "5"
+      ],
+      "expanded_name": "fee amount",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "fee amount",
+        "fee amt",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "fee",
+        "amt",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: fee_amt\nExpanded Name: fee amount\nBusiness Meaning: Numeric amount or quantity\nSynonyms: fee amount fee amt amount value number\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 0 15 10 25 5\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "tax_amt",
+      "data_type": "float64",
+      "distinct_count": 7,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": null,
+      "sample_values": [
+        "0.0",
+        "2.7",
+        "1.8",
+        "4.5",
+        "0.9"
+      ],
+      "expanded_name": "tax amount",
+      "business_meaning": "Numeric amount or quantity",
+      "synonyms": [
+        "tax amount",
+        "tax amt",
+        "amount",
+        "value",
+        "number"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "tax",
+        "amt",
+        "numeric"
+      ],
+      "semantic_text": "Column Name: tax_amt\nExpanded Name: tax amount\nBusiness Meaning: Numeric amount or quantity\nSynonyms: tax amount tax amt amount value number\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 0.0 2.7 1.8 4.5 0.9\nDistinct Count: 7\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "rvsl_ind",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 1.0,
+      "sample_values": [
+        "N",
+        "Y"
+      ],
+      "expanded_name": "reversal indicator",
+      "business_meaning": "Boolean yes/no flag",
+      "synonyms": [
+        "reversal indicator",
+        "rvsl ind",
+        "flag",
+        "indicator",
+        "boolean"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "rvsl",
+        "ind",
+        "flag"
+      ],
+      "semantic_text": "Column Name: rvsl_ind\nExpanded Name: reversal indicator\nBusiness Meaning: Boolean yes/no flag\nSynonyms: reversal indicator rvsl ind flag indicator boolean\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: N Y\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "rel_txn_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 7.0,
+      "sample_values": [
+        "REL9001",
+        "REL9002",
+        "REL9003",
+        "REL9004",
+        "REL9005"
+      ],
+      "expanded_name": "relationship transaction id",
+      "business_meaning": "Banking data element: relationship transaction id",
+      "synonyms": [
+        "relationship transaction id",
+        "rel txn id"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "rel",
+        "txn",
+        "id"
+      ],
+      "semantic_text": "Column Name: rel_txn_id\nExpanded Name: relationship transaction id\nBusiness Meaning: Banking data element: relationship transaction id\nSynonyms: relationship transaction id rel txn id\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: REL9001 REL9002 REL9003 REL9004 REL9005\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "curr_cd",
+      "data_type": "object",
+      "distinct_count": 3,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "INR",
+        "AUD",
+        "USD"
+      ],
+      "expanded_name": "currency code",
+      "business_meaning": "ISO currency code",
+      "synonyms": [
+        "currency code",
+        "curr cd",
+        "currency",
+        "money denomination"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "curr",
+        "cd",
+        "currency"
+      ],
+      "semantic_text": "Column Name: curr_cd\nExpanded Name: currency code\nBusiness Meaning: ISO currency code\nSynonyms: currency code curr cd currency money denomination\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: INR AUD USD\nDistinct Count: 3\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "src_sys_cd",
+      "data_type": "object",
+      "distinct_count": 2,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 3.0,
+      "sample_values": [
+        "DDA",
+        "CBS"
+      ],
+      "expanded_name": "source system code",
+      "business_meaning": "Banking data element: source system code",
+      "synonyms": [
+        "source system code",
+        "src sys cd"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "src",
+        "sys",
+        "cd"
+      ],
+      "semantic_text": "Column Name: src_sys_cd\nExpanded Name: source system code\nBusiness Meaning: Banking data element: source system code\nSynonyms: source system code src sys cd\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: DDA CBS\nDistinct Count: 2\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "batch_id",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 6.0,
+      "sample_values": [
+        "BAT101",
+        "BAT102",
+        "BAT103",
+        "BAT104",
+        "BAT105"
+      ],
+      "expanded_name": "batch id",
+      "business_meaning": "Banking data element: batch id",
+      "synonyms": [
+        "batch id"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "batch",
+        "id"
+      ],
+      "semantic_text": "Column Name: batch_id\nExpanded Name: batch id\nBusiness Meaning: Banking data element: batch id\nSynonyms: batch id\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: BAT101 BAT102 BAT103 BAT104 BAT105\nDistinct Count: 10\nNull Percent: 0.0"
+    },
+    {
+      "table_name": "dda_txns",
+      "table_description": "Demand deposit (checking/savings) transaction activity and balances",
+      "column_name": "load_ts",
+      "data_type": "object",
+      "distinct_count": 10,
+      "null_count": 0,
+      "null_pct": 0.0,
+      "avg_length": 19.0,
+      "sample_values": [
+        "2025-01-10 01:00:00",
+        "2025-01-11 01:00:00",
+        "2025-01-12 01:00:00",
+        "2025-01-13 01:00:00",
+        "2025-01-14 01:00:00"
+      ],
+      "expanded_name": "load ts",
+      "business_meaning": "Calendar date or timestamp",
+      "synonyms": [
+        "load ts",
+        "date",
+        "timestamp"
+      ],
+      "semantic_tags": [
+        "dda_txns",
+        "load",
+        "ts",
+        "date"
+      ],
+      "semantic_text": "Column Name: load_ts\nExpanded Name: load ts\nBusiness Meaning: Calendar date or timestamp\nSynonyms: load ts date timestamp\nTable Description: Demand deposit (checking/savings) transaction activity and balances\nSample Values: 2025-01-10 01:00:00 2025-01-11 01:00:00 2025-01-12 01:00:00 2025-01-13 01:00:00 2025-01-14 01:00:00\nDistinct Count: 10\nNull Percent: 0.0"
+    }
+  ]
+}

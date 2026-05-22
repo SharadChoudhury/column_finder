@@ -1,0 +1,40 @@
+add sample values from each column
+
+expand common banking abbreviations
+
+Add Confluence docs to enable RAG on top of them + dbt data knowledge
+
+
+source "/Users/sharadchoudhury/DE Projects and Resources/Projects/banking_semantic/.venv/bin/activate"
+.venv/bin/python -u app.py   
+
+Enhancements:
+1. provide the spark catalog csv to the agent to decide an update the code if required. Add the synonyms.json from office laptop.
+2. Below json has to be enriched using text extraction from curated data library page.  
+
+TABLES: dict[str, dict[str, str]] = {
+    "accounts": {
+        "table": "banking.accounts",
+        "description": "Bank account master with balances, limits, interest, and product details",
+    },
+    "customers": {
+        "table": "banking.customers",
+        "description": "Customer demographic, KYC, contact, and segmentation attributes",
+    },
+    "cuac": {
+        "table": "banking.cuac",
+        "description": "Customer-to-account relationship, ownership, and authorization linkage",
+    },
+    "cc_txns": {
+        "table": "banking.cc_txns",
+        "description": "Credit card transaction details including merchant and authorization data",
+    },
+    "dda_txns": {
+        "table": "banking.dda_txns",
+        "description": "Demand deposit (checking/savings) transaction activity and balances",
+    },
+}
+
+3. Return sample values for each column type that is returned in the results.
+4. Exclude few commonly used audit columns from the catalog to minimise storage for embeddings.
+5. Store embeddings in a vector db
